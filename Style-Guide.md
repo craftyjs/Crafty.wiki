@@ -2,15 +2,18 @@
 
 ## Components
 Components should be in title case and resemble Classes.
+
     Crafty.c("MyComponent", {
 
 ## Methods
 Methods should use camel case.
-   .myMethod()
+
+    .myMethod()
 
 ## Properties
 Properties should again be camel case.
-   .myProperty
+
+    .myProperty
 
 ## Visibility
 Private members must have an underscore `_` before the name. Only make it private if the user/developer should never invoke it or modify it. Public members can be anything as long as there is no underscore at the beginning.
