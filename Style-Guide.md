@@ -20,6 +20,11 @@ Private members must have an underscore `_` before the name. Only make it privat
 
 If the property is to be modified through Crafty Builder, it should be public.
 
+## Events
+Events should describe the action taking place. The event name should be in title case.
+
+    this.trigger("ButtonClicked")
+
 ## Comments
 Multiline comments should be at the start of every component detailing the purpose and the start of every public method and property. The multiline comments will be generated into the API. Use Markdown syntax to describe the method, property or component. It should start with `/**@` to denote that this should be generated.
 
