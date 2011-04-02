@@ -33,11 +33,13 @@ Use the following template for documenting:
     /**@
     * #nameOfThing
     * `public ReturnValue nameOfThing(Type arg)`
+    *
     * **Parameters:**
-    * `arg`
-    * :   `Type` Description of argument
+    *
+    * `arg` - `Type` Description of argument
     *
     * **Returns:**
+    *
     * Description of what it returns.
     *
     * Description of the thing, what it does and why.
@@ -47,3 +49,6 @@ Use the following template for documenting:
     */
 
 Use single line comments whenever necessary.
+
+## Crafty Namespace
+Try not pollute the `Crafty.` namespace too much. Use closures to create private variables for things that shouldn't be used or modified. Everything under the Crafty namespace should be documented and useful to the user.
