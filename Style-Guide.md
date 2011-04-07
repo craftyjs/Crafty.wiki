@@ -40,13 +40,17 @@ Use the following template for documenting:
     * @param name - Description of parameter
     * @param another - Description
     * @example
-    *     [code goes here]
-    * @end
+    * Explaination about what the example is doing.
+    * ~~~
+    * [code here]
+    * ~~~
     */
 
 See [here](http://daringfireball.net/projects/markdown/syntax) for Markdown syntax. `@sign` is used for the method signature. Include the visibility, the return value, the method and the parameters. If there is more than one way to use the method, include another `@sign`. Use square brackets in the parameter list for optional parameters.
 
     @sign public this Crafty.pause([Number id])
+
+The three tildas `~` denote a block of code. Put three one line before the code block and one after. It must be three.
 
 Use single line comments whenever necessary.
 
