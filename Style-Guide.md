@@ -40,7 +40,7 @@ Use the following template for documenting:
     * @param name - Description of parameter
     * @param another - Description
     * @example
-    * Explaination about what the example is doing.
+    * Explanation about what the example is doing.
     * ~~~
     * [code here]
     * ~~~
