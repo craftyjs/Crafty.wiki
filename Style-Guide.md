@@ -31,22 +31,22 @@ Multiline comments should be at the start of every component detailing the purpo
 Use the following template for documenting:
 
     /**@
-    * #nameOfThing
-    * `public ReturnValue nameOfThing(Type arg)`
-    *
-    * **Parameters:**
-    *
-    * `arg` - `Type` Description of argument
-    *
-    * **Returns:**
-    *
-    * Description of what it returns.
-    *
-    * Description of the thing, what it does and why.
-    *
-    * ##Use
-    *   [code example of how to use it]
+    * #Crafty.pause
+    * Unbinds all enterframe handlers and stores them away.
+    * Calling `.pause()` again will restore previously deactivated handlers.
+    * 
+    * @sign public this Crafty.pause()
+    * @sign public this Crafty.pause(String id);
+    * @param name - Description of parameter
+    * @param another - Description
+    * @example
+    *     [code goes here]
+    * @end
     */
+
+See [here](http://daringfireball.net/projects/markdown/syntax) for Markdown syntax. `@sign` is used for the method signature. Include the visibility, the return value, the method and the parameters. If there is more than one way to use the method, include another `@sign`. Use square brackets in the parameter list for optional parameters.
+
+    @sign public this Crafty.pause([Number id])
 
 Use single line comments whenever necessary.
 
