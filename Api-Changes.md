@@ -17,4 +17,4 @@
 * Added a namespace for DOM methods (Crafty.DOM)
 
 ### 0.4.1
-Getters and setters added
+* Getters and setters added
