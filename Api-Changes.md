@@ -2,6 +2,8 @@
 * _SAT now also returns normal of side hit
 * Changed keys are passed as data for the Change event
 * Added support for circle collision with Crafty.circle, which behaves like Crafty.polygon
+* Added TweenEnd event. It takes the Tweened property as an argument
+* Added HTML component.
 
 ### 0.4.3
 * .attach() takes multiple objects
