@@ -1,0 +1,20 @@
+### 0.4.4
+_SAT now also returns normal of side hit
+Changed keys are passed as data for the Change event
+Added support for circle collision with Crafty.circle, which behaves like Crafty.polygon
+
+### 0.4.3
+.attach() takes multiple objects
+DOM elements get components added as classes
+Animate renamed to SpriteAnimation
+Event names changed to PascalCase
+Sprite takes a tile height if not square
+
+### 0.4.2
+Added a Crafty.settings object
+Added a smaller setter function. Removed getter
+Removed unused components, Group, Health and Score.
+Added a namespace for DOM methods (Crafty.DOM)
+
+### 0.4.1
+Getters and setters added
