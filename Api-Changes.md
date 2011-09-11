@@ -1,3 +1,7 @@
+### 0.4.5
+* persist component renamed to Persist
+* Crafty.storage added. It's an abstraction over the different implementations of local storage providing basic save/load functionality across sessions
+
 ### 0.4.4
 * _SAT now also returns normal of side hit
 * Changed keys are passed as data for the Change event
