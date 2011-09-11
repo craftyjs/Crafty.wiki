@@ -1,5 +1,6 @@
 ### 0.4.5
 * persist component renamed to Persist
+* SceneChange event triggered when a scene is played
 * Crafty.storage added. It's an abstraction over the different implementations of local storage providing basic save/load functionality across sessions
 
 ### 0.4.4
