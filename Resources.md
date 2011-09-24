@@ -5,6 +5,8 @@ A list of all known Crafty resources. Feel free to add articles, demos etc.
 
 [Creating your first Crafty game](http://gitcp.com/sorenbs/jsgames-articles/create-a-game)
 
+ [Evolve Your hierarchy: Components and Entities for Game Design](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)
+
 [Building an RPG](http://dailyjs.com/2011/02/11/crafty/)
 
 [Crafty and PhoneGap](http://www.phonegap.com/2011/07/19/craftyjs-on-android-device-using-phonegap/)
