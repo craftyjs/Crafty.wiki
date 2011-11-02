@@ -14,6 +14,8 @@ A list of all known Crafty resources. Feel free to add articles, demos etc.
 ### Demos
 https://github.com/louisstow/Crafty/tree/master/demos
 
+http://craftyjs.com/demos.php
+
 ### Questions
 [Google grooups](https://groups.google.com/forum/#!forum/craftyjs)
 
