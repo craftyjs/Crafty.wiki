@@ -44,3 +44,15 @@ Provide various ways to define paths and have an entity move along this path. Th
 **Testing**
 
 Implement a fastForward(number frames) that will play these frames without drawing them. This will enable unit testing of stuff depending on time such as movement, tween etc.
+
+
+**Multiple Canvases**
+
+MOTIVATION
+
+Drawing a bunch of non-changing elements to a canvas (think background art) is expensive. It would be nice to be able to specify which canvas an entity is drawn to.
+
+IMPLEMENTATION
+
+ * Add a method to Crafty to add multiple canvases
+ * Add a method to associate an entity with a specific canvas
