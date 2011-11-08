@@ -24,6 +24,7 @@ IMPLEMENTATION
 
 The Action list could be implemented as a component that entities would require. Behaviors could be implemented as components. These components would then not be required by the entity, but consumed by the action list component. Alternatively a separate notion of a Behavior could be introduced in Crafty say, Crafty.b(). 
 
+See http://sonargame.com/2011/06/05/action-lists/ I think we can create a system that is more closely integrated with the component entity system of Crafty and more intuitive to use.
  
 **Render component**
 
@@ -37,14 +38,27 @@ Usually the choice between canvas and DOM comes down to performance. If someday 
 It would be beneficial to be able to describe all parts of a Crafty game in individual files and have a way to bring it all back together.
 If we decide on a standard way to describe things like components, entities, scenes in individual files it would make it much easier to create an editor with powerful features that exploit the structure of the game.
 
+The system described in http://sonargame.com/2011/06/28/component-based-game-objects-in-javascript/ might be of inspiration. Also mpetrovic is working on something similar https://github.com/mpetrovic/js_game/blob/master/components/data_store.js
+
 **Path movement**
 
 Provide various ways to define paths and have an entity move along this path. This could be a part of tween. Make it possible to have the entity rotated so that it always faces forward.
 
-**Testing**
+**Developer Version**
 
-Implement a fastForward(number frames) that will play these frames without drawing them. This will enable unit testing of stuff depending on time such as movement, tween etc.
+MOTIVATION
 
+Testing during development is tiresome using the dev tools available in browsers. Crafty should have to ability to inspect and change a lot of stuff at runtime.
+
+I would want to: 
+
+ * Click on entities and see and change values of all variables, the list of components.
+ * Pause the game and step through it frame by frame using keyboard shortcuts.
+ * Please add to this list :-)
+
+IMPLEMENTATION
+
+At compile time the Crafty source should be split into a Prod version and a Dev version. Create and document a clear way to mark code that should be discarded in the Prod version.
 
 **Multiple Canvases**
 
@@ -56,3 +70,4 @@ IMPLEMENTATION
 
  * Add a method to Crafty to add multiple canvases
  * Add a method to associate an entity with a specific canvas
+ * Add a property to the layer mechanism that forces a layer to be rendered on separate canvas
