@@ -2,6 +2,7 @@
 * persist component renamed to Persist
 * SceneChange event triggered when a scene is played
 * Crafty.storage added. It's an abstraction over the different implementations of local storage providing basic save/load functionality across sessions
+* New viewport functions: follow, centerOn, zoom, pan, mouselook
 
 ### 0.4.4
 * _SAT now also returns normal of side hit
