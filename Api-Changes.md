@@ -1,4 +1,5 @@
 ### 0.4.5
+* randomInt() moved to math.randomInt()
 * persist component renamed to Persist
 * SceneChange event triggered when a scene is played
 * Crafty.storage added. It's an abstraction over the different implementations of local storage providing basic save/load functionality across sessions
