@@ -44,7 +44,7 @@ The system described in http://sonargame.com/2011/06/28/component-based-game-obj
 
 Provide various ways to define paths and have an entity move along this path. This could be a part of tween. Make it possible to have the entity rotated so that it always faces forward.
 
-**Developer Version**
+**Developer Tools**
 
 MOTIVATION
 
@@ -58,7 +58,7 @@ I would want to:
 
 IMPLEMENTATION
 
-At compile time the Crafty source should be split into a Prod version and a Dev version. Create and document a clear way to mark code that should be discarded in the Prod version.
+Crafty Inspector is the first implementation attempt. The approach is to create a html page that contains a lot of extra stuff that inspects the running game and crafty engine. Small changes are introduced in Crafty to facilitate this. 
 
 **Multiple Canvases**
 
