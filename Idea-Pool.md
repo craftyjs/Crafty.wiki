@@ -29,7 +29,7 @@ If version 1.8, 1.9 and 2.1 exists these files are created:
 * cdn.crafty-modules.com/moduleSlug-1.x.js - 1.9
 * cdn.crafty-modules.com/moduleSlug-2.x.js - 2.1
 * cdn.crafty-modules.com/moduleSlug-DEV.js - Latest checkin (even if version wasn't updated)
-* cdn.crafty-modules.com/moduleSlug-RELEASE.js - Latest checkin where version changed
+* cdn.crafty-modules.com/moduleSlug-RELEASE.js - Latest checkin where version changed (2.1)
 
 **Layers**
 
