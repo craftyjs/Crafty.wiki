@@ -1,3 +1,5 @@
+### Overview
+
 A way for game developers to share components and other common game logic. It should be very easy to use a component. I am seeking to make this workflow possible:
 
 1. browse crafty-modules.com where description and samples are available of all components.
@@ -19,6 +21,8 @@ Modules live in their own repository on github where the creator enables a commi
 
 Fairly simple, right :-)
 
+### Files
+
 If version 1.8, 1.9 and 2.1 exists these files are created:
 
 * cdn.crafty-modules.com/modulename-1.8.js - 1.8
@@ -29,7 +33,7 @@ If version 1.8, 1.9 and 2.1 exists these files are created:
 * cdn.crafty-modules.com/modulename-DEV.js - Latest checkin (even if version wasn't updated)
 * cdn.crafty-modules.com/modulename-RELEASE.js - Latest checkin where version changed (2.1)
 
-### package.json ### 
+### package.json
 
 ```json
 {
