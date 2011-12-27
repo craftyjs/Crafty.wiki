@@ -3,7 +3,7 @@
 A way for game developers to share components and other common game logic. It should be very easy to use a component. I am seeking to make this workflow possible:
 
 1. browse crafty-modules.com where description and samples are available of all components.
-2. Specify component name/version. something like Crafty.components({ CoolComponent:1.4 })
+2. Specify component name/version. something like Crafty.modules({ CoolComponent:1.4 })
 3. Use the component in the game as if it was defined locally: Crafty.e("CoolComponent")
 
 We could use scriptjs to load the components http://dustindiaz.com/scriptjs
