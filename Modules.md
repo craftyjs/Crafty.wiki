@@ -52,7 +52,7 @@ If version 1.8, 1.9 and 2.1 exists these files are created:
     ],
     "dependencies": {
         "Mouse": ">0",
-        "Craftty": ">0.4"
+        "Crafty": ">0.4"
     },
     "description": "The mouse equivalent of Fourway. Click and the entity will move toward the point. NewDirection event will be triggered",
     "keywords": [
