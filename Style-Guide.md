@@ -32,6 +32,7 @@ Use the following template for documenting:
 
     /**@
     * #Crafty.pause
+    * @comp Parent Component else @category Relevant Category
     * Unbinds all enterframe handlers and stores them away.
     * Calling `.pause()` again will restore previously deactivated handlers.
     * 
