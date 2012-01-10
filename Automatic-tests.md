@@ -17,3 +17,4 @@ We could use one of these frameworks:
 
 * http://code.google.com/p/js-test-driver/
 * https://github.com/jquery/testswarm/
+* http://pivotal.github.com/jasmine/ - great bdd tests framework
