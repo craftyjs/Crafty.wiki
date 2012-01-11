@@ -11,7 +11,7 @@ Crafty.modules({ moveto: 'DEV' }, function () {
     //module is ready
 });
 ```
-3. Use the component in the game as if it was defined locally: Crafty.e("Move To")
+3. Use the component in the game as if it was defined locally: Crafty.e("MoveTo")
 
 We use scriptjs to load the components http://dustindiaz.com/scriptjs
 
