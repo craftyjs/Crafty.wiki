@@ -17,13 +17,13 @@ We use scriptjs to load the components http://dustindiaz.com/scriptjs
 
  * It's possible to load components at arbitrary points in time so stuff that is only needed in late levels don't  delay start of the game.
  * callback when a component is ready
+ * commit-hook pointing to craftycomponents.com
+ * jsfiddle support
+ * comments for component (disqus)
 
 TO DO: 
 
  * for performance we could make it possible to bundle a bunch of modules in one file or even combine it into the game source.
- * commit-hook pointing to craftycomponents.com
- * jsfiddle support
- * comments for module or version?
  * rating system for componets
 
 Module lives in their own repository on github. Any one can add it to craftycomponents.com through page. In the root of the repository is a [package.json](https://github.com/jquery/plugins.jquery.com/blob/master/docs/package.md) file with information about name, version, description etc. to be displayed on the modules website. Whenever the version changes we grab the code, minifies and publish to s3 under a naming system that the crafty script loader understands.
@@ -70,9 +70,12 @@ TO DO:
         "mouse",
         "move"
     ],
+    "jsfiddle" : "http://jsfiddle.net/zalun/NmudS/embedded/", 
     "homepage": "https://github.com/sorenbs/MoveTo",
     "files": [
         "moveto.js"
     ]
 }
+
+//If You don't want example tab just write "jsfiddle" : "disable",
 ```
