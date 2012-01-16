@@ -71,3 +71,9 @@ IMPLEMENTATION
  * Add a method to Crafty to add multiple canvases
  * Add a method to associate an entity with a specific canvas
  * Add a property to the layer mechanism that forces a layer to be rendered on separate canvas
+
+**Inspiration**
+
+http://www.adityaravishankar.com/2011/11/command-and-conquer-programming-an-rts-game-in-html5-and-javascript/
+
+http://www.html5rocks.com/en/tutorials/doodles/lem
