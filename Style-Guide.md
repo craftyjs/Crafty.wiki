@@ -60,7 +60,7 @@ Use single line comments whenever necessary.
 Try not to pollute the `Crafty.` namespace too much. Use closures to create private variables for things that shouldn't be used or modified. Everything under the Crafty namespace should be documented and useful to the user.
 
 ## Code standards
-We try to keep Crafty in [Consistent, Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js) with a few additions and clarifications:
+We try to keep Crafty in [Consistent, Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js) with these additional remarks:
 
  - All code in the repo should use tabs for indentation. If you want to use spaces you can configure git to convert back and forth.
  - No space inside parens. That is, the code should look like parseInt(num, 10);
