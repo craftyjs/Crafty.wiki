@@ -33,7 +33,8 @@ Use the following template for documenting:
     /**@
     * #Crafty.pause
     * @comp Parent Component else @category Relevant Category
-    * Unbinds all enterframe handlers and stores them away.
+    * @trigger EventName - event description - event data - short data description
+    * Unbinds all EnterFrame handlers and stores them away.
     * Calling `.pause()` again will restore previously deactivated handlers.
     * 
     * @sign public this Crafty.pause()
@@ -51,9 +52,9 @@ See [here](http://daringfireball.net/projects/markdown/syntax) for Markdown synt
 
     @sign public this Crafty.pause([Number id])
 
-The three tildas `~` denote a block of code. Put three one line before the code block and one after. It must be three.
+The three tildas `~` denote a block of code. Put three one line before the code block and one after. It must be three. Indentation in code blocks is 4 spaces.
 
 Use single line comments whenever necessary.
 
 ## Crafty Namespace
-Try not pollute the `Crafty.` namespace too much. Use closures to create private variables for things that shouldn't be used or modified. Everything under the Crafty namespace should be documented and useful to the user.
+Try not to pollute the `Crafty.` namespace too much. Use closures to create private variables for things that shouldn't be used or modified. Everything under the Crafty namespace should be documented and useful to the user.
