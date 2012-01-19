@@ -58,3 +58,22 @@ Use single line comments whenever necessary.
 
 ## Crafty Namespace
 Try not to pollute the `Crafty.` namespace too much. Use closures to create private variables for things that shouldn't be used or modified. Everything under the Crafty namespace should be documented and useful to the user.
+
+## Code standards
+We try to keep Crafty in [Consistent, Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js) with a few additions and clarifications:
+
+ - All code in the repo should use tabs for indentation. If you want to use spaces you can configure git to convert back and forth.
+ - No space inside parens. That is, the code should look like parseInt(num, 10);
+
+Example:
+
+    if (obj.__c) {
+        // object is entity
+        var data = { c: [], attr: {} };
+        obj.trigger("SaveData", data, prep);
+        for (var i in obj.__c) {
+            data.c.push(i);
+        }
+        data.c = data.c.join(', ');
+        obj = data;
+    }
