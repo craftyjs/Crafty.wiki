@@ -4,7 +4,7 @@
 * SceneChange event triggered when a scene is played
 * Crafty.storage added. It's an abstraction over the different implementations of local storage providing basic save/load functionality across sessions
 * New viewport functions: follow, centerOn, zoom, pan, mouselook
-* Crafty.scene now optionally accepts an uninit function as a third parameter when defining a scene.
+* Crafty.scene optionally accepts an uninit function as a third parameter when defining a scene.
 
 ### 0.4.4
 * _SAT now also returns normal of side hit
