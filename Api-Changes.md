@@ -7,7 +7,7 @@
 * Crafty.storage added. It's an abstraction over the different implementations of local storage providing basic save/load functionality across sessions
 * New viewport functions: follow, centerOn, zoom, pan, mouselook
 * Crafty.scene optionally accepts an uninit function as a third parameter when defining a scene.
-* helper functions added to isometric.
+* New isometric functions: pos2px, px2pos ,centerAt ,area,slice
 * The API documentation is now more exhaustive than ever :-)
 * .font is removed. Use .css to set style property instead.
 * e.mouseButton added to all mouse events to normalize across browsers. Used like: if(e.mouseButton == Crafty.mouseButtons.RIGHT) ...
