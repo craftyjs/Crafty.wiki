@@ -1,6 +1,6 @@
 ### 0.4.5
 * Crafty.module() is used to load community components from craftycomponents.com
-Crafty.math added with lots of vector, matrix and other useful functions.
+* Crafty.math added with lots of vector, matrix and other useful functions.
 * randRange() renamed to math.randomInt()
 * persist component renamed to Persist
 * SceneChange event triggered when a scene is played
