@@ -16,6 +16,8 @@ https://github.com/louisstow/Crafty/tree/master/demos
 
 http://craftyjs.com/demos.php
 
+[Mini Shooter made with Crafty](http://blackscorp.github.com/desert_rescue/)
+
 ### Questions
 [Google grooups](https://groups.google.com/forum/#!forum/craftyjs)
 
