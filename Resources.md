@@ -23,3 +23,5 @@ http://craftyjs.com/demos.php
 
 ### Stuff
 [Javascript Game Resources](http://gitcp.com/sorenbs/jsgames-articles/resources)
+[Free Game Images/Sounds and Musics](http://www.opengameart.org/)
+[Some more free Graphics](http://www.reinerstilesets.de/en)
