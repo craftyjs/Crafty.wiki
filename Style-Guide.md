@@ -32,66 +32,66 @@ Use the following templates for documenting.
 
 * For components,
 
-    /**@
-    * #Mouse
-    * @category Input
-    * Provides the entity with mouse related events
-    * @trigger MouseOver - when the mouse enters the entity - MouseEvent
-    * Description of the Mouse component
-    * @example
-    * ~~~
-    * myEntity.bind('Click', function() {
-    *      console.log("Clicked!!");
-    * })
-    * ~~~
-    */
+        /**@
+        * #Mouse
+        * @category Input
+        * Provides the entity with mouse related events
+        * @trigger MouseOver - when the mouse enters the entity - MouseEvent
+        * Description of the Mouse component
+        * @example
+        * ~~~
+        * myEntity.bind('Click', function() {
+        *      console.log("Clicked!!");
+        * })
+        * ~~~
+        */
 
 * For a function within a component,
 
-    /**@
-    * #.areaMap
-    * @comp Mouse
-    * @sign public this .areaMap(Crafty.Polygon polygon)
-    * @param polygon - Instance of Crafty.Polygon used to check if the mouse coordinates are inside this region
-    * @sign public this .areaMap(Array point1, .., Array pointN)
-    * @param point# - Array with an `x` and `y` position to generate a polygon
-    * Assign a polygon to the entity so that mouse events will only be triggered if
-    * the coordinates are inside the given polygon.
-    * ~~~
-    * Crafty.e("2D, DOM, Color, Mouse")
-    *     .color("red")
-    *     .attr({ w: 100, h: 100 })
-    *     .bind('MouseOver', function() {console.log("over")})
-    *     .areaMap([0,0], [50,0], [50,50], [0,50])
-    * ~~~
-    * @see Crafty.Polygon
-    */
+        /**@
+        * #.areaMap
+        * @comp Mouse
+        * @sign public this .areaMap(Crafty.Polygon polygon)
+        * @param polygon - Instance of Crafty.Polygon used to check if the mouse coordinates are inside this region
+        * @sign public this .areaMap(Array point1, .., Array pointN)
+        * @param point# - Array with an `x` and `y` position to generate a polygon
+        * Assign a polygon to the entity so that mouse events will only be triggered if
+        * the coordinates are inside the given polygon.
+        * ~~~
+        * Crafty.e("2D, DOM, Color, Mouse")
+        *     .color("red")
+        *     .attr({ w: 100, h: 100 })
+        *     .bind('MouseOver', function() {console.log("over")})
+        *     .areaMap([0,0], [50,0], [50,50], [0,50])
+        * ~~~
+        * @see Crafty.Polygon
+        */
 
 * For a Crafty function or object,
 
-    /**@
-    * #Crafty.pause
-    * @comp Parent Component else @category Relevant Category
-    * @trigger EventName - event description - event data - short data description
-    * Unbinds all EnterFrame handlers and stores them away.
-    * Calling `.pause()` again will restore previously deactivated handlers.
-    * 
-    * @sign public this Crafty.pause()
-    * @sign public this Crafty.pause(String id);
-    * @param name - Description of parameter
-    * @param another - Description
-    * @example
-    * Explanation about what the example is doing.
-    * ~~~
-    * [code here]
-    * ~~~
-    */
+        /**@
+        * #Crafty.pause
+        * @comp Parent Component else @category Relevant Category
+        * @trigger EventName - event description - event data - short data description
+        * Unbinds all EnterFrame handlers and stores them away.
+        * Calling `.pause()` again will restore previously deactivated handlers.
+        * 
+        * @sign public this Crafty.pause()
+        * @sign public this Crafty.pause(String id);
+        * @param name - Description of parameter
+        * @param another - Description
+        * @example
+        * Explanation about what the example is doing.
+        * ~~~
+        * [code here]
+        * ~~~
+        */
 
-See [here](http://daringfireball.net/projects/markdown/syntax) for Markdown syntax. `@sign` is used for the method signature. Include the visibility, the return value, the method and the parameters. If there is more than one way to use the method, include another `@sign`. Use square brackets in the parameter list for optional parameters.
+Use [Markdown syntax](http://daringfireball.net/projects/markdown/syntax) for formatting in the document. For example, \`.pause()\` is used to typeset `.pause()`. `@sign` is used for the method signature. Include the visibility, the return value, the method and the parameters. If there is more than one way to use the method, include another `@sign`. Use square brackets in the parameter list for optional parameters.
 
     @sign public this Crafty.pause([Number id])
 
-The three tildas `~~~` denote a block of code. Put three one line before the code block and one after. It must be three. Indentation in code blocks is 4 spaces.
+Use exactly three tildas `~~~` to denote a block of code. Put `~~~` before and after the code block. Indentation in code blocks is 4 spaces.
 
 Use single line comments whenever necessary.
 
