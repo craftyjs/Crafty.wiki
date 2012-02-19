@@ -28,7 +28,46 @@ Events should describe the action taking place. The event name should be in titl
 ## Comments
 Multiline comments should be at the start of every component detailing the purpose and the start of every public method and property. The multiline comments will be generated into the API. Use Markdown syntax to describe the method, property or component. It should start with `/**@` to denote that this should be generated.
 
-Use the following template for documenting:
+Use the following templates for documenting.
+
+* For components,
+
+    /**@
+    * #Mouse
+    * @category Input
+    * Provides the entity with mouse related events
+    * @trigger MouseOver - when the mouse enters the entity - MouseEvent
+    * Description of the Mouse component
+    * @example
+    * ~~~
+    * myEntity.bind('Click', function() {
+    *      console.log("Clicked!!");
+    * })
+    * ~~~
+    */
+
+* For a function within a component,
+
+    /**@
+    * #.areaMap
+    * @comp Mouse
+    * @sign public this .areaMap(Crafty.Polygon polygon)
+    * @param polygon - Instance of Crafty.Polygon used to check if the mouse coordinates are inside this region
+    * @sign public this .areaMap(Array point1, .., Array pointN)
+    * @param point# - Array with an `x` and `y` position to generate a polygon
+    * Assign a polygon to the entity so that mouse events will only be triggered if
+    * the coordinates are inside the given polygon.
+    * ~~~
+    * Crafty.e("2D, DOM, Color, Mouse")
+    *     .color("red")
+    *     .attr({ w: 100, h: 100 })
+    *     .bind('MouseOver', function() {console.log("over")})
+    *     .areaMap([0,0], [50,0], [50,50], [0,50])
+    * ~~~
+    * @see Crafty.Polygon
+    */
+
+* For a Crafty function or object,
 
     /**@
     * #Crafty.pause
@@ -52,7 +91,7 @@ See [here](http://daringfireball.net/projects/markdown/syntax) for Markdown synt
 
     @sign public this Crafty.pause([Number id])
 
-The three tildas `~` denote a block of code. Put three one line before the code block and one after. It must be three. Indentation in code blocks is 4 spaces.
+The three tildas `~~~` denote a block of code. Put three one line before the code block and one after. It must be three. Indentation in code blocks is 4 spaces.
 
 Use single line comments whenever necessary.
 
