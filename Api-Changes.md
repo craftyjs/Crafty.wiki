@@ -1,3 +1,5 @@
+### 0.4.6 (upcoming)
+
 ### 0.4.5
 * Crafty.module() is used to load community components from craftycomponents.com
 * Crafty.math added with lots of vector, matrix and other useful functions.
