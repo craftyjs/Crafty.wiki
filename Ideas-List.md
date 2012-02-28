@@ -1,6 +1,8 @@
 ###Crafty Builder
 **Explanation:** A web based interface to create games in Crafty.
+
 **Expected Results:** A proof of concept that can produce simple games and organise Crafty components, entities, assets, events and scenes.
+
 **Required Knowledge:** JavaScript, HTML5, DOM interaction and organisation
 
 ###Crafty Optimization
