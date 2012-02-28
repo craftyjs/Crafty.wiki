@@ -6,11 +6,11 @@
 **Required Knowledge:** JavaScript, HTML5, DOM interaction and organisation
 
 ###Crafty Optimization
-**Explanation:** Conduct performance tests of drawing methods, game loop, spatial data structure and other internals of Crafty.
+- **Explanation:** Conduct performance tests of drawing methods, game loop, spatial data structure and other internals of Crafty.
 
-**Expected Results:** Find opportunity for optimization in the internals.
+- **Expected Results:** Find opportunity for optimization in the internals.
 
-**Required Knowledge:** JavaScript, Performance Testing, Algorithms & Data Structures
+- **Required Knowledge:** JavaScript, Performance Testing, Algorithms & Data Structures
 
 ###Mobile Support in Crafty
 **Explanation:** Optimize the internals for mobile performance as well as input. Mainly in mobile browsers (Opera Mobile, Android Browser).
@@ -21,4 +21,5 @@
 
 ###Mentors
 Louis Stowasser
+
 Søren Bramer Schmidt
