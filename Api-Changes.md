@@ -1,4 +1,16 @@
-### 0.4.6 (upcoming)
+### 0.4.6
+* Better documentation for internals, including HashMap and DrawManager.
+* Crafty.module supports uppercase versions (RELEASE etc.) and now uses craftycomponents.com as default repo
+* .color() now acts as a getter
+* Rename .delay to .timeout and introduce a new Delay component that is smarter about game pause etc.
+* Fix the play sound forever issue
+* Crafty.isPaused() returns whether the game is paused or not.
+* Better support for tween chaining
+* Remove the div representation when DOM component is removed from entity. This enables you to switch between DOM and canvas without polluting the dom.
+* .toggleComponent added
+* .getDomId added to DOM component
+* .dragDirection added to Draggable component
+
 
 ### 0.4.5
 * Crafty.module() is used to load community components from craftycomponents.com
