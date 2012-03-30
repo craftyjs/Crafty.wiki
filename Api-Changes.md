@@ -1,3 +1,9 @@
+### 0.4.7
+* Fix bug with padding in sprite animations
+* Fix bug in math.randomElementOfArray
+* Improved documentation for SpriteAnimation and parts of core
+* this._flipX and this._flipY support for canvas entities
+
 ### 0.4.6
 * Better documentation for internals, including HashMap and DrawManager.
 * Crafty.module supports uppercase versions (RELEASE etc.) and now uses craftycomponents.com as default repo
