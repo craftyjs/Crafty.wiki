@@ -1,3 +1,9 @@
+### 0.4.8
+* entity.image() fixed for canvas entities
+* support different polygons for collision checking and mouse events
+* Loader creates new Image objects only if there is no existing, also for audio.
+* Fixed sounds, added volume parameter to play function
+
 ### 0.4.7
 * Fix bug with padding in sprite animations
 * Fix bug in math.randomElementOfArray
