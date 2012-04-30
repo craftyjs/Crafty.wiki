@@ -3,6 +3,8 @@
 * support different polygons for collision checking and mouse events
 * Loader creates new Image objects only if there is no existing, also for audio.
 * Fixed sounds, added volume parameter to play function
+* More documentation
+* Better layout of the Documentation
 
 ### 0.4.7
 * Fix bug with padding in sprite animations
