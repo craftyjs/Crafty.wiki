@@ -18,7 +18,7 @@ http://craftyjs.com/demos.php
 
 
 ### Questions
-[Google grooups](https://groups.google.com/forum/#!forum/craftyjs)
+[Google groups](https://groups.google.com/forum/#!forum/craftyjs)
 
 ### Stuff
 [Javascript Game Resources](http://gitcp.com/sorenbs/jsgames-articles/resources)
