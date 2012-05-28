@@ -1,3 +1,7 @@
+## 0.4.9
+* Crafty.selected indicates if the stage has focus. If so preventDefault and stopPropagation is called on keyboard events to prevent scrolling of the page.
+* particles renamed to Particles and the stage is now cleaned when the component is removed.
+
 ### 0.4.8
 * entity.image() fixed for canvas entities
 * support different polygons for collision checking and mouse events
