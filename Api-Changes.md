@@ -1,6 +1,22 @@
 ## 0.4.9
 * Crafty.selected indicates if the stage has focus. If so preventDefault and stopPropagation is called on keyboard events to prevent scrolling of the page.
 * particles renamed to Particles and the stage is now cleaned when the component is removed.
+* Improved module URI detection to allow for HTTPS:// and FILE://
+* Added 2D.unflip(dir)
+* Adjusted how "Change" is triggered on flipping to minimize flooding
+* fix #243 fix areaMap for canvas
+* Added support for ZQSD keys in Fourway and Twoway components (for azerty keyboard layout)
+* Fixes #252. Gravity and Multiway can now be used on the same entity. 
+* Modified the Gravity constant.
+* Fix cross browser issue with sound.
+* Crafty.DOM.inner.x and y are now calculated correctly
+* Added Crafty.viewport.scale
+* Crafty.asset introduced as getter and setter for assets. Use this instead of the Crafty.assets array!
+* Fix SpriteAnimation so it plays last frame of animation
+* .setName() function on entities used by DebugBar
+* Improvements on mobile support
+* Added Crafty.device
+* Lots of documentation added
 
 ### 0.4.8
 * entity.image() fixed for canvas entities
