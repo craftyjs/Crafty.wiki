@@ -32,7 +32,7 @@ _Triggered if Crafty.timer stopps_
 **NewEntity**
 _Triggered after new Entity was Created_
 
-**Move**
+**Moved**
 _Triggered after an Entity was moved_
 
 **Rotate**
