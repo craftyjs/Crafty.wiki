@@ -1,3 +1,12 @@
+## 0.5.1
+* Added FPS component to measure and display fps rate
+* Crafty.diamondIso added
+* Fix the startDrag function
+* fix Crafty.pause() in Firefox
+* SpriteAnimation .isPlaying() fixed
+* Crafty.addEntityFactory and Crafty.newFactoryEntity allows for the repeatable creation of an Entity
+* documentation improved
+
 ## 0.5.0
 * fixed IE bug
 * improvements to touch support
