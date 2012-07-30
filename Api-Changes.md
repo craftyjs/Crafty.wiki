@@ -1,3 +1,12 @@
+## 0.5.0
+* fixed IE bug
+* improvements to touch support
+* viewport is reset when scene is called
+* mute, unmute and toggle sound fixed/added
+* only update css style for DOM entities when changed. This improves performance and mitigates a problem on Chrome where it will download the same images again and again
+* in Multiway allow subsequent calls to the constructor to change settings
+* Crafty.stop(true) resets all state so you can start a new (or the same) game on the page
+
 ## 0.4.9
 * Crafty.selected indicates if the stage has focus. If so preventDefault and stopPropagation is called on keyboard events to prevent scrolling of the page.
 * particles renamed to Particles and the stage is now cleaned when the component is removed.
