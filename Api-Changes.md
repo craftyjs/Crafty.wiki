@@ -6,6 +6,7 @@
 * SpriteAnimation .isPlaying() fixed
 * Crafty.addEntityFactory and Crafty.newFactoryEntity allows for the repeatable creation of an Entity
 * documentation improved
+* documentation for Crafty.math.Vector2D and Crafty.math.Matrix2D added (lots of stuff!)
 
 ## 0.5.0
 * fixed IE bug
