@@ -1,4 +1,6 @@
 ## 0.5.1
+* CraftyStop is no longer triggered when the game is paused
+* Fix bug that prevented inputs from triggering when game is paused
 * Added FPS component to measure and display fps rate
 * Crafty.diamondIso added
 * Fix the startDrag function
