@@ -1,4 +1,5 @@
-## 0.5.1
+## 0.5.1 
+**August 2012**
 * CraftyStop is no longer triggered when the game is paused
 * Fix bug that prevented inputs from triggering when game is paused
 * Added FPS component to measure and display fps rate
@@ -11,6 +12,7 @@
 * documentation for Crafty.math.Vector2D and Crafty.math.Matrix2D added (lots of stuff!)
 
 ## 0.5.0
+**july 2012**
 * fixed IE bug
 * improvements to touch support
 * viewport is reset when scene is called
@@ -20,6 +22,7 @@
 * Crafty.stop(true) resets all state so you can start a new (or the same) game on the page
 
 ## 0.4.9
+**June 2012**
 * Crafty.selected indicates if the stage has focus. If so preventDefault and stopPropagation is called on keyboard events to prevent scrolling of the page.
 * particles renamed to Particles and the stage is now cleaned when the component is removed.
 * Improved module URI detection to allow for HTTPS:// and FILE://
@@ -40,6 +43,7 @@
 * Lots of documentation added
 
 ### 0.4.8
+**May 2012**
 * entity.image() fixed for canvas entities
 * support different polygons for collision checking and mouse events
 * Loader creates new Image objects only if there is no existing, also for audio.
@@ -48,12 +52,14 @@
 * Better layout of the Documentation
 
 ### 0.4.7
+**April 2012**
 * Fix bug with padding in sprite animations
 * Fix bug in math.randomElementOfArray
 * Improved documentation for SpriteAnimation and parts of core
 * this._flipX and this._flipY support for canvas entities
 
 ### 0.4.6
+**Marts 2012**
 * Better documentation for internals, including HashMap and DrawManager.
 * Crafty.module supports uppercase versions (RELEASE etc.) and now uses craftycomponents.com as default repo
 * .color() now acts as a getter
@@ -68,6 +74,7 @@
 
 
 ### 0.4.5
+**February 2012**
 * Crafty.module() is used to load community components from craftycomponents.com
 * Crafty.math added with lots of vector, matrix and other useful functions.
 * randRange() renamed to math.randomInt()
@@ -90,6 +97,7 @@
 * Lots of bug fixes.
 
 ### 0.4.4
+**January 2012**
 * _SAT now also returns normal of side hit
 * Changed keys are passed as data for the Change event
 * Added support for circle collision with Crafty.circle, which behaves like Crafty.polygon
