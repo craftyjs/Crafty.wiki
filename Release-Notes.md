@@ -1,3 +1,10 @@
+## Crafty Builder 
+**September 2012**
+* No improvements to the Crafty engine was released this month. Efforts were spend on: 
+* Online IDE www.craftybuilder.com Expect many changes in the future
+* a major rewrite of the drawing system. See https://groups.google.com/forum/?fromgroups=#!topic/craftyjs/b73gpKLE7nE
+
+
 ## 0.5.1 
 **August 2012**
 * CraftyStop is no longer triggered when the game is paused
