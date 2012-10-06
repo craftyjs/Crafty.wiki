@@ -1,3 +1,12 @@
+
+## Crafty Builder 
+**October 2012**
+* For autoPause = true, check that game is actually paused on window blur before pausing
+* Added ability to pause/unpause/togglePause of individual audio objects
+* better input handling for Text component
+* Improved support for local storage including IE10 and new versions of Chrome and FF
+* Crafty.viewport.bounds variable can be used to override the game area that is normally calculated by Crafty.map.boundaries()
+
 ## Crafty Builder 
 **September 2012**
 * No improvements to the Crafty engine was released this month. Efforts were spend on: 
