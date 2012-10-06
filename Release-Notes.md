@@ -1,5 +1,4 @@
-
-## Crafty Builder 
+## 0.5.2
 **October 2012**
 * For autoPause = true, check that game is actually paused on window blur before pausing
 * Added ability to pause/unpause/togglePause of individual audio objects
