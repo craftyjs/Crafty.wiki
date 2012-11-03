@@ -1,3 +1,12 @@
+## 0.5.3
+**November 2012**
+* allow svg images in loader
+* detach from parent when destroyed to fix memory leak
+* better handling of corner cases in hashmap by using Math.round
+* improved documentation
+* other bugfixes and small improvements.
+[commits](https://github.com/craftyjs/Crafty/compare/0.5.2...0.5.3)
+
 ## 0.5.2
 **October 2012**
 * For autoPause = true, check that game is actually paused on window blur before pausing
