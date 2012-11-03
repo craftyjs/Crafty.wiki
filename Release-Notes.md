@@ -5,6 +5,7 @@
 * better handling of corner cases in hashmap by using Math.round
 * improved documentation
 * other bugfixes and small improvements.
+
 [commits](https://github.com/craftyjs/Crafty/compare/0.5.2...0.5.3)
 
 ## 0.5.2
