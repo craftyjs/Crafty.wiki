@@ -16,6 +16,8 @@
 * Improved support for local storage including IE10 and new versions of Chrome and FF
 * Crafty.viewport.bounds variable can be used to override the game area that is normally calculated by Crafty.map.boundaries()
 
+[commits](https://github.com/craftyjs/Crafty/compare/0.5.1...0.5.2)
+
 ## Crafty Builder 
 **September 2012**
 * No improvements to the Crafty engine was released this month. Efforts were spend on: 
@@ -36,6 +38,8 @@
 * documentation improved
 * documentation for Crafty.math.Vector2D and Crafty.math.Matrix2D added (lots of stuff!)
 
+[commits](https://github.com/craftyjs/Crafty/compare/0.5.0...0.5.1)
+
 ## 0.5.0
 **july 2012**
 * fixed IE bug
@@ -45,6 +49,8 @@
 * only update css style for DOM entities when changed. This improves performance and mitigates a problem on Chrome where it will download the same images again and again
 * in Multiway allow subsequent calls to the constructor to change settings
 * Crafty.stop(true) resets all state so you can start a new (or the same) game on the page
+
+[commits](https://github.com/craftyjs/Crafty/compare/0.4.9...0.5.0)
 
 ## 0.4.9
 **June 2012**
@@ -67,6 +73,8 @@
 * Added Crafty.device
 * Lots of documentation added
 
+[commits](https://github.com/craftyjs/Crafty/compare/0.4.8...0.4.9)
+
 ### 0.4.8
 **May 2012**
 * entity.image() fixed for canvas entities
@@ -76,12 +84,16 @@
 * More documentation
 * Better layout of the Documentation
 
+[commits](https://github.com/craftyjs/Crafty/compare/0.4.7...0.4.8)
+
 ### 0.4.7
 **April 2012**
 * Fix bug with padding in sprite animations
 * Fix bug in math.randomElementOfArray
 * Improved documentation for SpriteAnimation and parts of core
 * this._flipX and this._flipY support for canvas entities
+
+[commits](https://github.com/craftyjs/Crafty/compare/0.4.6...0.4.7)
 
 ### 0.4.6
 **Marts 2012**
@@ -96,6 +108,8 @@
 * .toggleComponent added
 * .getDomId added to DOM component
 * .dragDirection added to Draggable component
+
+[commits](https://github.com/craftyjs/Crafty/compare/0.4.5...0.4.6)
 
 
 ### 0.4.5
