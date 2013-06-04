@@ -1,3 +1,23 @@
+##0.5.4
+
+**June 2013**
+
+- Added a workaround for a webkit bug that prevented the load callback from triggering when using images that were already loaded.  (This often caused Tiled-Map-Importer to fail).
+- Rotation now works properly for elements with children attached, including collision areas
+- The "Text" component now provides a default font size and family ("10px sans-serif") making it possible to set one and not the other; entities no longer share font information; DOM text can be set to be unselectable
+- Inputs and textareas should work properly with canvas now
+- "Delay" component's `delay` now allows for repeating events; returns the proper result
+- Canvas and general drawing performance should be improved
+- indexedDB implementation is updated
+- Setting `_alpha=0`  and `visible=false` will now work properly
+- Keyboard events should now work properly in Opera.
+- When initializing Crafty, you can provide an element to use as the stage
+
+*Known Issues*
+
+- Multiple issues when changing the viewport
+- Quirks with SpriteAnimation in some corner cases
+
 ## 0.5.3
 **November 2012**
 * allow svg images in loader
