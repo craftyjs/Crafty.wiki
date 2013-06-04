@@ -18,6 +18,8 @@
 - Multiple issues when changing the viewport
 - Quirks with SpriteAnimation in some corner cases
 
+[Detailed release notes](https://github.com/craftyjs/Crafty/wiki/Release-Note-0.5.4)
+
 ## 0.5.3
 **November 2012**
 * allow svg images in loader
