@@ -2,10 +2,10 @@ Crafty repo
 
 These are the important directories:
 
-* /src -- The source code for Crafty
-* /build  -- Scripts for building crafty and its documentation
-* /tests -- Unit tests using the qunit framework.  (Several are broken, but core and events should work.)
-* /demos -- Small demos of various parts of Crafty's functionality.  They can be used to check functionality not covered by the unit tests (such as whether rendering works!)
+* `/src` -- The source code for Crafty
+* `/build`  -- Scripts for building crafty and its documentation
+* `/tests` -- Unit tests using the qunit framework.  (Several are broken, but core and events should work.)
+* `/demos` -- Small demos of various parts of Crafty's functionality.  They can be used to check functionality not covered by the unit tests (such as whether rendering works!)
 
 ###  Building
 
