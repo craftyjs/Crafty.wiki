@@ -24,7 +24,7 @@ Just open up the html files to run the tests in a browser.    The following test
 ### Source code
 To make Crafty more maintainable, it is split into many separate source files.  Build scripts concatanate these files into one monolithic files: `crafty.js`.  Comments in the source code are used to generate the documentation.
 
-**core.js** --Core methods:
+**core.js** - Core methods:
  - `Crafty.c` for creating components, `Crafty.e` for entities
  - `bind`, `unbind` and similar event handling code
  - `Crafty()`  searching for entities
@@ -32,7 +32,7 @@ To make Crafty more maintainable, it is split into many separate source files.  
  - `Crafty.timer.step` for handling the game loop, as well as `pause`, `stop`, and similar functions
  - `Crafty.extend` is defined here
 
-**extensions.js** -- Misc. additional imortant code
+**extensions.js** - Misc. additional imortant code
  - testing support for canvas, CSS transitions, deviceorientation, devicemotion, audio and so on
  - `Crafty.sprite` for creating sprites from spritesheets
  - `Crafty.addEvent` and `Crafty.removeEvent`  for directly handling DOM events
