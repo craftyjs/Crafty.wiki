@@ -2,7 +2,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 
 * Fork Crafty on github.
 * Clone the forked repo locally
- * (Or, if you already have a working fork, pull any changes from upstream into `develop`)
+ * (Or, if you already have a local clone, pull any changes from upstream into `develop`)
 * From the `develop` branch, create and checkout a *new* branch to work upon. 
 * Make your changes in that branch
 * Push the changes to your github repo
