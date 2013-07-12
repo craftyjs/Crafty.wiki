@@ -23,4 +23,4 @@ Some tips
  * There's no need for a branch's history to reflect any mistakes you've made along the way.  A clean history is easier to read and understand.
  * If you make a mistake in your last commit, then `git commit --amend` is your friend.
  * rebase can do many things -- squashing multiple commits to one, reordering commits, etc. 
- * But *don't* alter history in your public repo if someone else is working on that branch
+ * But *don't* alter history in your public repo if someone else is working off that branch
