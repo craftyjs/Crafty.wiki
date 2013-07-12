@@ -1,4 +1,4 @@
-0.6.0-alpha (Jul 12)
+0.6.0-alpha (notes as of  Jul 12)
 
 Improvements/bug fixes
 
