@@ -9,7 +9,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * Once it is accepted, remember to pull those changes back into the develop branch! 
 
 
-If you're unfamiliar with git, pages to help you!
+If you're unfamiliar with git, these pages should help you!
 
 * Github: [Setting up git](https://help.github.com/articles/set-up-git)
 * Github: [Forking a repo](https://help.github.com/articles/fork-a-repo)
