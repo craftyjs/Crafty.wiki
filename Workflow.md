@@ -2,7 +2,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 
 * Fork Crafty on github.
 * Clone the forked repo locally
-* From develop, create and checkout a new branch to work upon.
+* From the `develop` branch, create and checkout a *new* branch to work upon.
 * Make your changes in that branch
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
@@ -12,5 +12,8 @@ Some tips
 
 * Each new feature should go in its own new branch, not on the develop branch.  That lets you work on multiple features at once!
 * A pull request on github is keyed to the branch, not a specific commit.  So any further changes you make to the branch will show up on the pull request.
-* If you make a mistake in a commit, then `git commit --amend` is your friend.
-* Unless someone else is working with you on the branch, it's ok to rebase even after you've submitted a pull request.
+* Don't be afraid to change history when working solo, even after a pull request has been opened:
+ * There's no need for a branch's history to reflect any mistakes you've made along the way.  A clean history is easier to read and understand.
+ * If you make a mistake in your last commit, then `git commit --amend` is your friend.
+ * rebase can do many things -- squashing multiple commits to one, reordering commits, etc. 
+ * But *don't* alter history in your public repo if someone else is working on that branch
