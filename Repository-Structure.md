@@ -16,7 +16,7 @@ The build scripts currently depend on php.
 
 ### Testing
 
-Just open up the html files to run the tests in a browser.    The following tests should pass; others are broken.
+Just open up the html files to run the tests in a browser.    The following tests should pass; others are currently broken.
 
 * **core.html** -- tests many parts of Crafty's core functionality
 * **events.html** -- tests several aspects of Crafty's event system
