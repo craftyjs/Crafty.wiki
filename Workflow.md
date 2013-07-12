@@ -9,7 +9,9 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * Once it is accepted, remember to pull those changes back into the develop branch! 
 
 Some tips
-
+* If you're unfamiliar with git, github has some help pages for you!
+ * [Setting up git](https://help.github.com/articles/set-up-git)
+ * [Forking a repo](https://help.github.com/articles/fork-a-repo)
 * Each new feature should go in its own new branch, not on the develop branch.  That lets you work on multiple features at once!
 * A pull request on github is keyed to the branch, not a specific commit.  So any further changes you make to the branch will show up on the pull request.
 * Don't be afraid to change history when working solo, even after a pull request has been opened:
