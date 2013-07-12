@@ -4,7 +4,8 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * Clone the forked repo locally
  * (Or, if you already have a local clone, pull any changes from upstream into `develop`)
 * From the `develop` branch, create and checkout a *new* branch to work upon. 
-* Make your changes in that branch (If it makes sense, add some qunit tests!)
+* Make your changes in that branch.
+* If sensible, add some qunit tests!
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
 * Once it is accepted, remember to pull those changes back into the develop branch! 
