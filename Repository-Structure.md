@@ -1,4 +1,4 @@
-Crafty repo
+This is an explanation of the main Crafty repo.
 
 These are the important directories:
 
