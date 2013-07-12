@@ -6,7 +6,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * From the `develop` branch, create and checkout a *new* branch to work upon. 
 * Make your changes in that branch.
  * Change are made to the individual files in the `/src` directory, not to `crafty.js`.
- * If sensible, add some [qunit](http://api.qunitjs.com/) tests!
+ * If sensible, add some [qunit tests](http://api.qunitjs.com/) in `/tests/`!
 * Check that your code works, and that there are no regressions!
  * Remember to build `crafty.js` before checking
  * The existing unit tests (`tests/core.html`) should still pass.
