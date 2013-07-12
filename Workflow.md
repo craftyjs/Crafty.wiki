@@ -5,7 +5,9 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
  * (Or, if you already have a local clone, pull any changes from upstream into `develop`)
 * From the `develop` branch, create and checkout a *new* branch to work upon. 
 * Make your changes in that branch.
-* If sensible, add some qunit tests!
+ * Change are made to the individual files in the `/src` directory, not to `crafty.js`.
+ * If sensible, add some qunit tests!
+* Check for regressions:  the unit tests (`tests/core.html`) should still pass.
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
 * Once it is accepted, remember to pull those changes back into the develop branch! 
