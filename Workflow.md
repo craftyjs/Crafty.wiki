@@ -7,7 +7,9 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * Make your changes in that branch.
  * Change are made to the individual files in the `/src` directory, not to `crafty.js`.
  * If sensible, add some qunit tests!
-* Check for regressions:  the unit tests (`tests/core.html`) should still pass.
+* Check for regressions!
+ * The existing unit tests (`tests/core.html`) should still pass.
+ * Make sure any games you've been working on aren't unexpectedly broken by your changes
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
 * Once it is accepted, remember to pull those changes back into the develop branch! 
