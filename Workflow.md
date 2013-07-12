@@ -6,7 +6,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * Make your changes in that branch
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
-* Once it is accepted, pull those changes back into the develop branch
+* Once it is accepted, remember to pull those changes back into the develop branch! 
 
 Some tips
 
