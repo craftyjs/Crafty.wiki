@@ -5,6 +5,7 @@ Welcome to the Crafty wiki!
 * [More pages](https://github.com/craftyjs/Crafty/wiki/_pages)
 
 If you're interested in contributing:
+* [[Building]]: How to set up your build environment.  (Necessary if you want to test any changes.)
 * [[Repository Structure]]: What files go where in the main repo, how to build crafty
 * [[Workflow]]: How to best submit pull requests and use git
 * [[Style Guide]]: Code style conventions, including how to document components/etc.
