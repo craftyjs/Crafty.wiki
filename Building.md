@@ -1,6 +1,6 @@
 There are two ways to build Crafty and its documentation.  These instructions assume you've already cloned the Crafty repo on your machine.
 
-## Grunt
+## Node and grunt
 This uses node and [GruntJS](grunt.js.com).  To get started
 
 1. If necessary, install [node](node.js) and its package manager [npm](https://npmjs.org/).
@@ -13,3 +13,9 @@ That's it!  Now you can use these commands:
 * `grunt qunit`: runs unit tests
 * `grunt uglify`: minifies crafty.js
 * `grunt release`: builds crafty.js, crafty-min.js, and the documentation
+
+## PHP
+If PHP is installed, you can also use some included PHP scripts:
+* `build/build-crafty.php` builds crafty.js
+* `build/build-api.php` builds the documentation
+
