@@ -1,4 +1,4 @@
-Welcome to the Crafty wiki!  You can [download](https://github.com/craftyjs/Crafty/releases) or view the [documentation](http://craftyjs.com/api/) elsewhere.
+Welcome to the Crafty wiki!  You can [download Crafty](https://github.com/craftyjs/Crafty/releases) or view its [documentation](http://craftyjs.com/api/) elsewhere.
 
 * [[Release Notes]]
 * [More pages](https://github.com/craftyjs/Crafty/wiki/_pages)
