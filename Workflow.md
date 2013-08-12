@@ -13,7 +13,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
  * Make sure any games you've been working on aren't unexpectedly broken by your changes
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
-* Once it is accepted, remember to pull those changes back into the develop branch! 
+* Once it is accepted, remember to pull those changes back into your develop branch! 
 
 
 If you're unfamiliar with git, these pages should help you!  And there are a lot of great resources out there if you search for them.
