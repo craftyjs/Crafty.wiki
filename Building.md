@@ -8,7 +8,7 @@ This uses node and [GruntJS](grunt.js.com).  To get started
 3. Install the packages Crafty uses to build by running `npm install` in Crafty's root directory.  (The one with `package.json`.)  This step will pull in about 30MB of required node modules and their dependencies, and place them in the `node_modules` directory of the project.
 
 That's it!  Now you can use these commands:
-* `grunt`: builds crafty.js
+* `grunt`: builds crafty.js and validates it.
 * `grunt api`: builds the documentation
 * `grunt qunit`: runs unit tests
 * `grunt uglify`: minifies crafty.js
