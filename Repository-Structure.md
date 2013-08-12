@@ -11,11 +11,12 @@ These are the important directories:
 
 The build scripts currently use node.  For now you can also use the old php scripts.  
 
-Full information can be found [here](https://github.com/craftyjs/Crafty/wiki/Building
+Full information can be found [here](https://github.com/craftyjs/Crafty/wiki/Building)
 
 ### Testing
+If you've set up the grunt environment, you can run the tests with the command `grunt qunit`.  The tests will use node's javascript engine (V8, same as Chrome), with PhantomJS for rendering.
 
-Just open up the html files to run the tests in a browser.    The following tests should pass; others are currently broken.
+You can also open up the html files to run the tests in a browser, which is necessary to test alternate browser engines.  The following tests should pass; others might.  (TODO: update this list)
 
 * **core.html** -- tests many parts of Crafty's core functionality
 * **events.html** -- tests several aspects of Crafty's event system
