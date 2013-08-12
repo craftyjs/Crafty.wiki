@@ -1,4 +1,4 @@
-There are two ways to build Crafty and its documentation.  These instructions assume you've already cloned the Crafty repo on your machine, and are for developers interested in contributing to the project.
+There are two ways to build Crafty and its documentation.  These instructions assume you've already cloned the Crafty repo on your machine, and are for developers interested in contributing to the project.  Others can just download the most recent versions of Crafty [here](https://github.com/craftyjs/Crafty/releases).
 
 ## Node and grunt
 This uses node and [GruntJS](grunt.js.com).  To get started
