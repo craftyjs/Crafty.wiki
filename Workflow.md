@@ -23,7 +23,7 @@ If you're unfamiliar with git, these pages should help you!  And there are a lot
 * [Git Basics](http://git-scm.com/book/ch1-3.html)
 
 Some tips
-
+* If you're making large changes, you should let the community know! Either post on the forum or open an issue -- that'll help you get guidance and prevent duplicated effort.
 * Each new feature should go in its own new branch, not on the develop branch.  That lets you work on multiple features at once!
 * A pull request on github is keyed to the branch, not a specific commit.  So any further changes you make to the branch will show up on the pull request.
 * Don't be afraid to change history when working solo, even after a pull request has been opened:
