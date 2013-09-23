@@ -19,7 +19,7 @@ If you are always drawing the same image, it is usually easier to just load the 
 ```
 Crafty.c("DiagonalLine", {
     init: function () {
-        this.requires("2D, Canvas");
+        this.requires("2D, Canvas, Color");
         this.bind("Draw", this._draw_me);
     },
     _draw_me: function (e) {
