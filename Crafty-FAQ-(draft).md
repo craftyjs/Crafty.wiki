@@ -36,7 +36,7 @@ Crafty.c("DiagonalLine", {
 
 Crafty.e("DiagonalLine").attr({x: 10, y: 20, w: 5, h: 7});
 ```
-(The last line is just an example: It draws a diagonal line from (10,20) to (15, 17).)
+(The last line is just an example: It draws a diagonal line from (10,20) to (15, 27).)
 
 Keep in mind:
 * Whenever the appearance (shape, color, position, etc.) of the drawing changes, be sure to run `this.trigger("Change")`. Otherwise Crafty does not realize that it needs to redraw. Changing `this.x` or `this.y` triggers Change automatically, but other kinds of changes may not.
