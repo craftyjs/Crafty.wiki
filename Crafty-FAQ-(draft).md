@@ -1,5 +1,9 @@
 This is a draft FAQ that could eventually be put at craftyjs.com
 
+## This is my first time ever using javascript. Can I do a project using Crafty?
+
+Sure! Doing a project is a great way to learn a new skill. However, you should also work through a javascript course or tutorial to learn how javascript works in general (syntax, variables, functions). A good course will also show you [how to debug javascript](http://www.creativebloq.com/javascript/javascript-debugging-beginners-3122820). Finally, keep your project as simple as possible when you're first learning.
+
 ## How do events (bind, trigger) work?
 
 There are two types of event bindings:
@@ -11,6 +15,8 @@ Then there are two types of event triggers:
 
 * An entity-specific event trigger (the usual case). You would run `some_entity.trigger("PlayerDeath")`. It runs the functions bound to PlayerDeath, but ONLY those owned by the same entity, i.e. `some_entity`.
 * A global event trigger (less common). You would run `Crafty.trigger("PlayerDeath")`. It runs EVERYTHING bound to PlayerDeath, no matter what entity owns it, and also including the global events.
+
+For debugging, starting in version 0.6.0, you can run the command `console.log(Crafty.debug('handlers'));` to see the internal object that stores all the information about which functions are bound to which events.
 
 ## On an HTML5 canvas, I can draw arbitrary lines, shapes, gradients, etc. How do I do that in Crafty?
 
@@ -43,3 +49,13 @@ Keep in mind:
 * An entity with this component needs to have the `2D` and `Canvas` components too, and it needs to have x, y, w, h properties that define an invisible rectangular box which is _as big or bigger_ than the drawing. This is important - it communicates to Crafty where the entity is, so that Crafty can correctly redraw only the parts of the canvas that need to be updated. (If you want, you can make the invisible rectangular box the size of the whole canvas; the only disadvantage of doing this is that it will force Crafty to redraw more entities more often, so the game may run slower.)
 * Nothing will draw until you set `this.ready = true;`
 * You should think of `e.pos._x` as a synonym of `this._x`, and `e.pos._y` as a synonym of `this._y`, but with the special advantage that if you rotate or flip the entity (using the normal Crafty commands, e.g. `this.rotation = 90;`, `this.flip('X');`, `this.origin('center');`, etc.), your drawing will rotate or flip in the correct way.
+
+## I have an idea to improve Crafty -- either changing the code or improving a description on the [documentation pages](http://craftyjs.com/api/) -- What is the next step?
+
+The easiest way to proceed is to write an email to the [mailing list](https://groups.google.com/forum/#!forum/craftyjs), or open a "New Issue" on the [github repository](https://github.com/craftyjs/Crafty/issues?state=open). Someone else can change the code for you.
+
+Alternatively, if you already know how to use git, you can change the code yourself and then submit a pull request to the "develop" branch of the [github repository](https://github.com/craftyjs/Crafty/issues?state=open). Before you submit the pull request, you should make sure that the change actually works, by re-building and testing the `crafty.js` file and/or the API documentation pages. [See instructions here.](https://github.com/craftyjs/Crafty/wiki/Building)
+
+## Where can I find more help?
+
+Please search the [mailing list](https://groups.google.com/forum/#!forum/craftyjs) to see if anyone has already asked the same question that you have. You can join and post to the mailing list. If your question is about code that behaves wrong or in a funny way, it is helpful if you can capture the issue in a small [jsfiddle](http://jsfiddle.net) demonstration. If you include the link in your email, everyone will be able to understand your question very easily and you will get a better answer.
