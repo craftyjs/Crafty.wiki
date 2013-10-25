@@ -65,14 +65,6 @@ To make Crafty more maintainable, it is split into many separate source files.  
 - time.js -- Component "Delay"
 
 
-These files are only necessary for compiling a complete `crafty.js`
-
-- license.txt -- Licensing information
-- intro.js -- Preamble for built crafty.js file
-- outro.js -- Closing lines for built crafty.js file
-
-
-
 
 
 
