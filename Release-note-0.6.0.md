@@ -3,8 +3,7 @@
 **Improvements/bug fixes**
 
 - Substantial reworking of how "SpriteAnimation" works.  **Not backwards compatible.**
-- Refactoring of the viewport functions.  **Needs testing!**
- - Should improve performance, but likely to break stuff
+- Refactoring of the viewport functions. 
 - Fix to centerOn for non-zero origins
 - DOM sprites now scale to entity size
 - Collision hitboxes now automatically match the entities dimensions by default
@@ -32,5 +31,4 @@
 - Crafty now uses the [gruntjs](http://gruntjs.com/) framework for building and development work.
  - Adds features like jsvalidation and automated running of qunit tests to the build process
  - New doc generator (written in CoffeeScript)
- - Requires node instead of php.  (The PHP builder will stick around for a little bit, but its days are numbered!)
-- Better compatibility with bower
+ - Requires nodejs instead of php.
