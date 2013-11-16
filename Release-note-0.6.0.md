@@ -1,7 +1,7 @@
 0.6.0-beta (notes as of Nov 16)
 
 **Notable changes and new features**
-- Substantial reworking to how "SpriteAnimation" works
+- Substantial reworking of how "SpriteAnimation" works
  - Not backwards compatible
  - Different set of methods, and animation durations defined in ms instead of frames
 - The game loop is now customizable to some extent
