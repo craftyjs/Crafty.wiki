@@ -16,6 +16,11 @@ See the associated documentation pages for more info
 - The `remove` method of a component is now run on removal/destruction.  (It's like the opposite of `init`)
 - New set of Debug components
 
+**Known issues**
+- Poor behavior in IE8 
+- Some of the viewport transitions do not animate correctly
+- Canvas text does not update correctly
+
 **Improvements/bug fixes**
 - Fix to centerOn for non-zero origins
 - DOM sprites now scale to entity size
