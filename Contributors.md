@@ -1,0 +1,1 @@
+Thanks to all the following people and entities for contributing to the development of Crafty!
