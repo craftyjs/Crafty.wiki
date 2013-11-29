@@ -5,7 +5,7 @@ Totally separate units of functionality are ok in separate commits, but bugfixes
 There are two steps: first rewriting your local history, and then force pushing to override your github fork's history.  This assumes your github fork is just a mirror of your local repo; see the note at the bottom for another approach.
 
 ###  How to squash commits
-So as a last step before the PR is merged, any extra commits should be squashed down.  A convenient way to do this is via an interactive rebase.  From the feature branch in question, the command is `rebase -i HEAD~N`, where N is the number of commits you need to squash down.  (You can read more about this [in the git manual](http://git-scm.com/book/en/Git-Tools-Rewriting-History).)
+A convenient way to do this is via an interactive rebase.  From the feature branch in question, the command is `rebase -i HEAD~N`, where N is the number of commits you need to squash down.  (You can read more about this [in the git manual](http://git-scm.com/book/en/Git-Tools-Rewriting-History).)
 
 The command will open up your editor with a list of commits and some instructions.  If you used `HEAD~3`, it would look something like this:
 ~~~
@@ -26,7 +26,7 @@ pick a5f4a0d Added documentation
 ~~~
 To squash down to a single commit, you want to replace every `pick` except the first one with `squash`.  You'll then be given the opportunity to rewrite the commit message.
 
-There's obviously more advanced things you can do here -- reordering commits, changing commit messages, etc.
+There's obviously more advanced things you can do here -- reordering commits, changing commit messages, etc.  Again, [see the docs](http://git-scm.com/book/en/Git-Tools-Rewriting-History) if you need to know more!  :)
 
 ### Force pushing
 This will rewrite your history.  Because of this, you won't be able to do a regular push to your github repo -- you'll need to do a force push: `git push feature-branch -f`.  
