@@ -1,5 +1,9 @@
 It's pretty common for a PR to consist of multiple commits, either because you made several in your original work, or because of requested changes.  But *ideally*, commits to the main repo are self-contained; Crafty should work and pass tests at any given commit.
 
+Totally separate units of functionality are ok in separate commits, but bugfixes, adding docs, and intermediate versions should be squashed down.
+
+There are two steps: first rewriting your local history, and then force pushing to override your github fork's history.  This assumes your github fork is just a mirror of your local repo; see the note at the bottom for another approach.
+
 ###  How to squash commits
 So as a last step before the PR is merged, any extra commits should be squashed down.  A convenient way to do this is via an interactive rebase.  From the feature branch in question, the command is `rebase -i HEAD~N`, where N is the number of commits you need to squash down.  (You can read more about this [in the git manual](http://git-scm.com/book/en/Git-Tools-Rewriting-History).)
 
