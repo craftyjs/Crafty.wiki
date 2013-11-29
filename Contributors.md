@@ -102,3 +102,6 @@ Thanks to all the following people (and/or entities) for contributing to the dev
 * Sam Saccone <samccone@gmail.com>
 * pawurb <p.urbanek89@gmail.com>
 * Grady Laksmono <grady@albumatic.com>
+
+### Other contributors
+* Vorm - Serious games
