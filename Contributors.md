@@ -1,10 +1,5 @@
-Thanks to all the following people (and/or entities) for contributing to the development of Crafty!
+Thanks to all the following people (and/or entities) for contributing to the development of Crafty!  (This list is auto-generated from git's commit log, and might contain duplicates.)
 
-* louis <louisstow@gmail.com>
-* U-ACER\Louis Stowasser <Louis Stowasser@acer.(none)>
-* Louis Stowasser <Louis Stowasser@acer.(none)>
-* U-Louistop\Louis <Louis@Louistop.(none)>
-* Louis Stowasser <Louis@Louistop.(none)>
 * Louis Stowasser <louisstow@gmail.com>
 * Leo Koppelkamm <diebuche@gmail.com>
 * sorenbs <sorenbs@gmail.com>
