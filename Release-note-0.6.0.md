@@ -1,4 +1,4 @@
-0.6.0-beta (notes as of Nov 16)
+0.6.0 (notes as of Nov Dec 3)
 
 **Notable changes and new features**
 
@@ -8,7 +8,8 @@ See the associated documentation pages for more info
  - Different set of methods, and animation durations defined in ms instead of frames
 - The game loop is now customizable to some extent
  - EnterFrame events are now passed the time since the last frame.
- - Should allow for better performance for some types of games
+ - *Should* allow for better performance for some types of games
+ - As a new feature, there might still be some uncaught bugs!
 - Refactoring of the viewport functions -- drastically improved performance
 - New binding methods
  - One time events with one()
@@ -19,7 +20,6 @@ See the associated documentation pages for more info
 **Known issues**
 - Poor behavior in IE8 
 - Some of the viewport transitions do not animate correctly
-- Canvas text does not update correctly
 
 **Improvements/bug fixes**
 - Fix to centerOn for non-zero origins
