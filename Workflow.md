@@ -8,8 +8,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
  * Change are made to the individual files in the `/src` directory, not to `crafty.js`.
  * If sensible, add some [qunit tests](http://api.qunitjs.com/) in `/tests/`!
 * Check that your code works, and that there are no regressions!
- * Remember to build `crafty.js` before checking
- * The existing unit tests (`tests/core.html`) should still pass.
+ * Run the unit tests and jshint through the command `grunt check`.
  * Make sure any games you've been working on aren't unexpectedly broken by your changes
 * Push the changes to your github repo
 * Submit a pull request from your repo back to the original repository
