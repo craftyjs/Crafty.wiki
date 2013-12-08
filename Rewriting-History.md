@@ -1,3 +1,5 @@
+**tl;dr:*  Use `git rebase -i develop` to squash commits.
+
 It's pretty common for a PR to consist of multiple commits, either because you made several in your original work, or because of requested changes.  But *ideally*, commits to the main repo are self-contained; Crafty should work and pass tests at any given commit.
 
 Totally separate units of functionality are ok in separate commits, but bugfixes, adding docs, and intermediate versions should be squashed down.
