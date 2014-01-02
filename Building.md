@@ -10,12 +10,8 @@ This uses node and [GruntJS](grunt.js.com).  To get started
 That's it!  Now you can use these commands:
 * `grunt`: builds crafty.js and validates it.
 * `grunt api`: builds the documentation
-* `grunt qunit`: runs unit tests
+* `grunt check`: runs unit tests
 * `grunt uglify`: minifies crafty.js
 * `grunt release`: builds crafty.js, crafty-min.js, and the documentation
 
-## PHP
-If PHP is installed, you can also use some included PHP scripts:
-* `build/build-crafty.php` builds crafty.js
-* `build/build-api.php` builds the documentation
 
