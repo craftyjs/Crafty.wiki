@@ -45,7 +45,7 @@ Crafty.e("DiagonalLine").attr({x: 10, y: 20, w: 5, h: 7});
 (The last line is just an example: It draws a diagonal line from (10,20) to (15, 27).)
 
 Keep in mind:
-* Whenever the appearance (shape, color, position, etc.) of the drawing changes, be sure to run `this.trigger("Change")`. Otherwise Crafty does not realize that it needs to redraw. Changing `this.x` or `this.y` triggers Change automatically, but other kinds of changes may not.
+* Whenever the appearance (shape, color, position, etc.) of the drawing changes, be sure to run `this.trigger("Change")`. (Or "Invalidate" from version 0.6.2 on).  Otherwise Crafty does not realize that it needs to redraw. Changing `this.x` or `this.y` triggers Change automatically, but other kinds of changes may not.
 * An entity with this component needs to have the `2D` and `Canvas` components too, and it needs to have x, y, w, h properties that define an invisible rectangular box which is _as big or bigger_ than the drawing. This is important - it communicates to Crafty where the entity is, so that Crafty can correctly redraw only the parts of the canvas that need to be updated. (If you want, you can make the invisible rectangular box the size of the whole canvas; the only disadvantage of doing this is that it will force Crafty to redraw more entities more often, so the game may run slower.)
 * Nothing will draw until you set `this.ready = true;`
 * You should think of `e.pos._x` as a synonym of `this._x`, and `e.pos._y` as a synonym of `this._y`, but with the special advantage that if you rotate or flip the entity (using the normal Crafty commands, e.g. `this.rotation = 90;`, `this.flip('X');`, `this.origin('center');`, etc.), your drawing will rotate or flip in the correct way.
