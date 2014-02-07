@@ -6,7 +6,3 @@ Supported:
 * Chrome (version?)
 * Safari?
 * Opera?
-
-# Caveats
-
-TBD: decide if we want to document CraftyJS support caveats here, such as `.color('none')` not working on Firefox (use `.color('rgb(0, 0, 0, 0)')` instead)
