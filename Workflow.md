@@ -32,7 +32,7 @@ Some tips
  * But *don't* alter history in your public repo if someone else is working off that branch
 
 Example of how to squash multiple commits into one, on a feature branch:
-```bash
+```
 git checkout <name of your feature branch>
 git rebase -i <put the first letters of the revision just before your first commit here>
 <pick the first commit, squash the following commits in the editor that comes up, save & exit editor>
