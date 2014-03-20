@@ -31,7 +31,7 @@ Some tips
  * rebase can do many things -- squashing multiple commits to one, reordering commits, etc. 
  * But *don't* alter history in your public repo if someone else is working off that branch
 
-### Squashinq commits
+### Squashing commits
 Example of how to squash multiple commits into one, on a feature branch:
 ```
 git checkout <name of your feature branch>
