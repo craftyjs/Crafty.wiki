@@ -9,7 +9,7 @@ There are two steps: first rewriting your local history, and then force pushing 
 ###  How to squash commits
 A convenient way to do this is via an interactive rebase.  From the feature branch in question, the command is `git rebase -i HEAD~N`, where N is the number of commits you need to squash down.  (You can read more about this [in the git manual](http://git-scm.com/book/en/Git-Tools-Rewriting-History).)  
 
-You can also specify that you want to rebase very commit since you split off from a particular branch -- for Crafty this is probably develop.  The command would then be `git rebase -i develop`.
+You can also specify that you want to rebase the commits after you split off from a particular branch -- for Crafty this is probably develop.  The command would then be `git rebase -i develop`.
 
 The command will open up your editor with a list of commits and some instructions.  If you used `HEAD~3`, it would look something like this:
 ~~~
