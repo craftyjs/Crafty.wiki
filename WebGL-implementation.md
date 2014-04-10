@@ -74,12 +74,11 @@ They also implement `switchTo` and `renderBatch` methods which are called by the
  - attribute vec3 **aOrientation**: `<ox, oy, rotation>` The actual (not relative) position of the entity's center and its rotation about that center.  (Duplicated)
  - attribute vec4 **aExtra**: `<globalZ, alpha, flipX, flipY>` flipX and flipY aren't used, and globalZ actually has no effect in normal rendering (see above re: the z-ordering).  (Duplicated)
  
-
- The "Color" entity defines
+The "Color" entity defines
  
  - attribute vec4 **aColor**: `<r, g, b, a>` Non-premultiplied color values.  (Duplicated)
  
- The "Sprite" entity defines
+The "Sprite" entity defines
   
  - attribute vec2 **aTextureCoord**: `<u, v>` The coordinates on the sprite sheet associated with each vertex.
  - uniform vec2 **uTextureDimensions**: `<w, h>` the width and height of the base texture. 
