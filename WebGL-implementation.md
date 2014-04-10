@@ -67,15 +67,12 @@ They also implement `switchTo` and `renderBatch` methods which are called by the
  
  The vertex program takes information about the entity, and renders it accordingly.  This information is a mixture of uniform variables (shared by all entities) and attributes.  Data which varies between entities but not per vertex (such as the color or rotation of an entity) must unfortunately be duplicated for each vertex, so that it's accessible to the vertex shader.  (We can't use uniforms because we need to render multiple entities per pass.)
  
-  There is one uniform variable:
+  There are some variables which are necessary in any program:
  
-   - **uViewport**: `<x, y, scaled width, scaled height>` the coordinates of the viewport combined with its current scale
-   
-   The following attributes are associated with any 2D entity:
- 
- - vec2 **aPosition**: `<x, y>` The actual location of each vertex. 
- - vec3 **aOrientation**: `<ox, oy, rotation>` The actual (not relative) position of the entity's center and its rotation about that center.  (Duplicated)
- - vec4 **aExtra**: `<globalZ, alpha, flipX, flipY>` flipX and flipY aren't used, and globalZ actually has no effect in normal rendering (see above re: the z-ordering).  (Duplicated)
+ - uniform **uViewport**: `<x, y, scaled width, scaled height>` the coordinates of the viewport combined with its current scale
+ - attribute vec2 **aPosition**: `<x, y>` The actual location of each vertex. 
+ - attribute vec3 **aOrientation**: `<ox, oy, rotation>` The actual (not relative) position of the entity's center and its rotation about that center.  (Duplicated)
+ - attribute vec4 **aExtra**: `<globalZ, alpha, flipX, flipY>` flipX and flipY aren't used, and globalZ actually has no effect in normal rendering (see above re: the z-ordering).  (Duplicated)
  
 
  The "Color" entity defines
