@@ -32,7 +32,8 @@ Some tips
  * But *don't* alter history in your public repo if someone else is working off that branch
 
 ### Squashing commits
-Example of how to squash multiple commits into one, on a feature branch:
+For a more complete tutorial read [[Rewriting History]].
+Quick example of how to squash multiple commits into one, on a feature branch:
 ```
 git checkout <name of your feature branch>
 git rebase -i <put the first letters of the revision just before your first commit here>
