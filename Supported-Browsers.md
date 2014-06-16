@@ -7,8 +7,8 @@ Supported:
 * Safari?
 * Opera?
 
-Unofficial, incomplete testing of Crafty 0.6.2:
+Unofficial community browser support testing of Crafty 0.6.2:
 * IE9+
 * Firefox 4+ (haven't tested older versions)
 * Safari 5.1> (5.1.0 crashed but after I've removed Crafty's audio facilities it works fine)
-* Opera 12.16+ (haven't tested older versions)
+* Opera 12+ (haven't tested older versions)
