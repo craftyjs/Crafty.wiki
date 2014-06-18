@@ -42,14 +42,16 @@ The system described in http://sonargame.com/2011/06/28/component-based-game-obj
 IMPLEMENTATION PROPOSAL 1
 * Implement Entity Hirarchy
 * Decide on Standard for XML format(Smaller than JSON for our purpose!)
-* For example: `
-<entity id="character"components="Color" x="1" y="1">
-  <entity id="gun" x="4" y="5" />
-</entity>
-`
+* For example: 
+`<entity id="character"components="Color" x="1" y="1">`
+  `<entity id="gun" x="4" y="5" />`
+`</entity>`
+
 * Implement XML parser for standard.
 _Note: Components would reside in js files, scences would be defined using a similar syntax
 and it would be bound together using a `<file>` tag. There would also be a `<html>` tag. 
+
+
 **Path movement**
 
 Provide various ways to define paths and have an entity move along this path. This could be a part of tween. Make it possible to have the entity rotated so that it always faces forward.
