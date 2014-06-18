@@ -39,7 +39,17 @@ It would be beneficial to be able to describe all parts of a Crafty game in indi
 If we decide on a standard way to describe things like components, entities, scenes in individual files it would make it much easier to create an editor with powerful features that exploit the structure of the game.
 
 The system described in http://sonargame.com/2011/06/28/component-based-game-objects-in-javascript/ might be of inspiration. Also mpetrovic is working on something similar https://github.com/mpetrovic/js_game/blob/master/components/data_store.js
-
+IMPLEMENTATION PROPOSAL 1
+* Implement Entity Hirarchy
+* Decide on Standard for XML format(Smaller than JSON for our purpose!)
+* For example: `
+<entity id="character"components="Color" x="1" y="1">
+  <entity id="gun" x="4" y="5" />
+</entity>
+`
+* Implement XML parser for standard.
+_Note: Components would reside in js files, scences would be defined using a similar syntax
+and it would be bound together using a `<file>` tag. There would also be a `<html>` tag. 
 **Path movement**
 
 Provide various ways to define paths and have an entity move along this path. This could be a part of tween. Make it possible to have the entity rotated so that it always faces forward.
@@ -53,7 +63,7 @@ Testing during development is tiresome using the dev tools available in browsers
 I would want to: 
 
  * Click on entities and see and change values of all variables, the list of components.
- * Pause the game and step through it frame by frame using keyboard shortcuts.
+ * Pause the game and step through it frame by frame using leopard shortcuts.
  * Please add to this list :-)
 
 IMPLEMENTATION
@@ -77,3 +87,15 @@ IMPLEMENTATION
 http://www.adityaravishankar.com/2011/11/command-and-conquer-programming-an-rts-game-in-html5-and-javascript/
 
 http://www.html5rocks.com/en/tutorials/doodles/lem
+
+**Entity Hirarchy**
+
+MOTIVATION
+Currently, the attach method, while sufficent
+isn't very pretty. Furthermore this solution 
+could lead to solution to the other ideas.
+
+IMPLEMENTATION
+* Add method of storing a DOM of entites
+* Implement a DOM access method.
+
