@@ -12,5 +12,5 @@ When you submit a pull request to the original Crafty repository, Travis CI will
 The developers can then go ahead and merge your pull request, without fearing that your contribution may break the code.
 
 ### How do I enable Travis CI for my fork?
-Follow [Step 1](http://about.travis-ci.org/docs/user/getting-started/#Step-one%3A-Sign-in) and [Step 2](http://about.travis-ci.org/docs/user/getting-started/#Step-two%3A-Activate-GitHub-Service-Hook). You can skip the rest of the steps, as the required `.travis.yml` file is already included in Crafty's repository.   
+Follow [Step 1](http://about.travis-ci.org/docs/user/getting-started/#Step-one%3A-Sign-in) and [Step 2](http://docs.travis-ci.com/user/getting-started/#Step-two%3A-Activate-GitHub-Webhook). You can skip the rest of the steps, as the required `.travis.yml` file is already included in Crafty's repository.   
 If you just make little changes to your code (e.g. you update the readme) and you do not want Travis to automatically test your commit, you can [skip a Travis build](http://about.travis-ci.org/docs/user/how-to-skip-a-build/#Not-All-Commits-Need-CI-Builds).
