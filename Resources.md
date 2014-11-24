@@ -21,7 +21,7 @@ http://craftyjs.com/demos.php
 [Google groups](https://groups.google.com/forum/#!forum/craftyjs)
 
 ### Stuff
-[Javascript Game Resources](http://gitcp.com/sorenbs/jsgames-articles/resources)
+[Javascript Game Resources](https://github.com/sorenbs/jsgames-articles/blob/master/resources.textile)
 
 [Free Game Images/Sounds and Musics](http://www.opengameart.org/)
 
