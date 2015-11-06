@@ -59,3 +59,7 @@ Alternatively, if you already know how to use git, you can change the code yours
 ## Where can I find more help?
 
 Please search the [mailing list](https://groups.google.com/forum/#!forum/craftyjs) to see if anyone has already asked the same question that you have. You can join and post to the mailing list. If your question is about code that behaves wrong or in a funny way, it is helpful if you can capture the issue in a small [jsfiddle](http://jsfiddle.net) demonstration. If you include the link in your email, everyone will be able to understand your question very easily and you will get a better answer.
+
+## How can I use WebFonts?
+
+See [#968](https://github.com/craftyjs/Crafty/issues/968).
