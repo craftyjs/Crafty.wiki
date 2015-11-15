@@ -63,3 +63,10 @@ Please search the [mailing list](https://groups.google.com/forum/#!forum/craftyj
 ## How can I use WebFonts?
 
 See [#968](https://github.com/craftyjs/Crafty/issues/968).
+
+## Why are my bullets passing through other entities without registering hits?
+
+This phenomen is called "tunneling", which happens when fast moving, small entities pass through other thin entities.
+In short, the problem is that the entity moves so fast that it never touches another entity and just jumps over it between two consecutive frames, as if no collision occurred.
+This is usually circumvented by performing continuous collision detection, as described in more detail [here](http://www.stencyl.com/help/view/continuous-collision-detection/).
+However, you can approximate the CCD by expanding the collision search area to the area the entity has skipped between frames (look at `Supportable` component implementation).
