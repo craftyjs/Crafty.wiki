@@ -156,5 +156,3 @@ Produces in step 3 this screenshot
 ![template-multi-thirdland-expected](https://cloud.githubusercontent.com/assets/3935691/11760031/575ce4f0-a08a-11e5-845b-933a094cf17d.png)
 
 And **checks** if the new screenshots match the previously recorded ones within margin of error.
-
-What do you think? This should give us much needed confidence when doing changes to graphics stuff.
