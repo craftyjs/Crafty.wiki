@@ -9,11 +9,11 @@ These tests consist of two test files:
 
 * Look at `tests/webdriver/index-webdriver.html`. Insert `<my-test-name>` at the start of the file (you will see comment). Optionally specify a condition when it should be executed - you don't want to run WebGL tests in old browsers.
 
-* For creating the two needed test files you have 2 available alternatives:
+* For creating the two needed test files you have two available alternatives:
    * __Statically__: Create two test files, one named `tests/webdriver/<my-test-name>.html` and the other one named `tests/webdriver/<my-test-name>.js` (the former being the code that will run in browser, the latter being the webdriver code). Copy & paste existing test files (e.g. [`template-crafty.html`](https://github.com/craftyjs/Crafty/blob/develop/tests/webdriver/template-crafty.html) & [`template-crafty.js`](https://github.com/craftyjs/Crafty/blob/develop/tests/webdriver/template-crafty.js)) in order to ensure a base structure, that the test internals rely on.
    * __Dynamically__: Create a test file `tests/webdriver/<my-test-name>.js` that contains both the webdriver code and the code that can generate the test script which will run in a browser. Copy & paste existing test files (e.g. [the `color` tests](https://github.com/craftyjs/Crafty/tree/develop/tests/webdriver/color)) in order to ensure a base structure, that the test internals rely on.
 
-* When you first run your new tests via `npm test` (== `grunt check`), or more specifically via `grunt test-local-webdriver`, you will probably see error messages complaining about non-existent screenshots. This works as intended: The test internals look for corresponding screenshots in `tests/assets/webdriver/<my-test-name>-expected.png`. If they can't find them, they will be regenerated and error thrown. A 2nd test run should give no more errors. Deleting existing expected screenshots is also possible. The expected screenshots are committed to the repository.
+* When you first run your new tests via `npm test` (== `grunt check`), or more specifically via `grunt test-local-webdriver`, you will probably see error messages complaining about non-existent screenshots. This works as intended: The test internals look for corresponding screenshots in `tests/assets/webdriver/<my-test-name>-expected.png`. If they can't find them, they will be regenerated and error thrown. A second test run should give no more errors. Deleting existing expected screenshots is also possible. The expected screenshots are committed to the repository.
 * Failed screenshots from local tests can be observed in the `build/webdriver/failed` directory. Failed screenshots from SauceLabs tests can be observed on [Crafty Distro#regression-tests](https://github.com/craftyjs/Crafty-Distro/tree/regression-tests).
 
 ## Anything to keep in mind when constructing a browser test page?
@@ -22,7 +22,7 @@ These tests consist of two test files:
 
 * Preserve the base structure given by other test pages. Crafty will be initted for you with a resolution of 320 x 240 px, in the default `cr-stage` div. Background will be set to gray. CSS rules will remove all margins and paddings.
 
-* This means all elements in test page should fit into the given resolution! If you want more freedom, checkout `template-generic` and `template-local`.
+* This means all elements in test page should fit into the given resolution! If you want more freedom, checkout [`template-generic`](https://github.com/craftyjs/Crafty/blob/develop/tests/webdriver/template-generic.js) and `template-local`([`.html`](https://github.com/craftyjs/Crafty/blob/develop/tests/webdriver/template-local.html) & [`.js`](https://github.com/craftyjs/Crafty/blob/develop/tests/webdriver/template-local.js)).
 
 ## Ok, I constructed a browser test page. Which webdriver test commands can I use?
 
