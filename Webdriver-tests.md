@@ -46,8 +46,10 @@ These tests consist of two test files:
 ## What do `waitBarrier` and `signalBarrier` do?
 
 These two functions serve for synchronization points between the test page and your webdriver test.
-The test page has to somehow signal when it is done rendering all relevant Crafty entities - that's what `signalBarrier(<label>)` is for.
-You can then wait for a specific synchronization point with `waitBarrier(<label>)` in your webdriver test code - you can also increase the default wait timeout by passing an additional argument representing the timeout to wait in ms.
+   
+The test page has to somehow signal when it is done rendering all relevant Crafty entities - that's what `signalBarrier(<label>)` is for. You can then wait for a specific synchronization point with `waitBarrier(<label>)` in your webdriver test code - you can also increase the default wait timeout by passing an additional argument representing the timeout to wait in ms.   
+
+You can analogously wait for the webdriver test code to take a screenshot and signal its completion before proceeding to render something different on the test page.
 
 ## Miscellaneous
 
