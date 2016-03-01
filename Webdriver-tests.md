@@ -49,14 +49,11 @@ You can then wait for a specific synchronization point with `waitBarrier(<label>
 
 ## Miscellaneous
 
-* `supported-browsers.json` lists the browser we test on
-* This PR adds example test templates, not all tests covering every functionality, some tests will come in next PR. Additional tests can always be added over time.
-* fixes #950
-* save permanent test fixtures to tests/assets/webdriver and temporary test results to build/webdriver.
-* uploads screenshots of failed tests to Crafty-Distro/regression-tests.
-* streamlines Gruntfile.
-* changes all open sauce (in the cloud) tests to only work on pre-release `testing` branch.
-* In order to make it work for all browsers on Open Sauce, some dirty hacks have to be done:
+* The file [`supported-browsers.json`](https://github.com/craftyjs/Crafty/blob/develop/supported-browsers.json) lists the browser we test on
+* The permanent test fixtures are saved to [`tests/assets/webdriver`](https://github.com/craftyjs/Crafty/tree/develop/tests/assets/webdriver) and temporary test results to [`build/webdriver`](https://github.com/craftyjs/Crafty/tree/develop/build/webdriver).
+* All open sauce (in the cloud) tests only work on pre-release [testing branch](https://github.com/craftyjs/Crafty/tree/testing).
+* Screenshots of failed cloud tests are uploaded to [Crafty-Distro/regression-tests](https://github.com/craftyjs/Crafty-Distro/tree/regression-tests).
+* In order to make it work for all browsers on Open Sauce, some dirty hacks have been included:
    * simulate synthetic events for those that do not support native ones
    * rotate, crop and scale screenshots from android browsers
 
