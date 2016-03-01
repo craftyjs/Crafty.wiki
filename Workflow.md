@@ -7,6 +7,7 @@ If you're interested in contributing to Crafty, here is an outline of the workfl
 * Make your changes in that branch.
  * Change are made to the individual files in the `/src` directory, not to `crafty.js`.
  * If sensible, add some [qunit tests](http://api.qunitjs.com/) in `/tests/`!
+ * If sensible, add some [[webdriver tests|Webdriver-tests]] in `/tests/webdriver/`!
 * Check that your code works, and that there are no regressions!
  * Run the unit tests and jshint with the command `grunt check`.
  * Make sure any games you've been working on aren't unexpectedly broken by your changes
