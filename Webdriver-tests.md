@@ -31,9 +31,15 @@ These tests consist of two test files:
 * There is a global `browser` instance which you send commands to. The commands are all asynchronous and chain together like [promises](https://github.com/kriskowal/q) - don't forget to `return` the promise chain! All available commands are listed in [WebdriverIO API docs](http://webdriver.io/api.html).
 
 * Additional commands are added by the test internals, which should be preferred to the WebdriverIO ones - they are specifically tailored to the (sometimes extreme) differences to features available in different browser drivers:
-   * `testUrl` - navigates to proper url matching your `<my-test-name>`
+   * `testUrl` - navigates to proper test page
+      * if no param provided, navigates to url matching your `<my-test-name>`
+      * else if at least one param is provided, dynamically generates a test page and navigates to it (as explained above)
+          * param of type `string` - serialized test script which will be inserted into dynamically generated test page `<my-test-name>.html`
+          * optional 1st param of type `string` - `<other-test-name>` to use for dynamically generating the test page `<other-test-name>.hml`
    * `assertResemble` - compares newly taken screenshots to expected ones, or records new expected screenshots (as explained above)
-      * optional param of type `string` - prefix for the screenshot, enables multiple screenshots per test file
+      * optional param of type `string` - screenshot file-name modifier
+         * param starts with `-` -  prefix for the screenshot file-name, enables multiple screenshots per test file
+         * param does not start with `-` - force specific screenshot file-name, enables comparison of one screenshot across multiple test files
       * optional param of type `number` - error threshold for image comparison, omit unless there is reason to increase it
       * optional param of type `boolean` - enable strict antialiasing image comparison, screenshots on android have to be stretched, resulting in antialiased edges, which are ignored by default - enable for precise image comparison (e.g. pixelart)
       * optional param of type `object` - crop the screenshot to specific region, defaults to whole 320x240 viewport
