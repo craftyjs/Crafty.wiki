@@ -101,7 +101,7 @@ Try not to pollute the `Crafty.` namespace too much. Use closures to create priv
 ## Code standards
 We try to keep Crafty in [Consistent, Idiomatic JavaScript](https://github.com/rwldrn/idiomatic.js) with these additional remarks:
 
- - All code in the repo should use tabs for indentation. If you want to use spaces you can configure git to convert back and forth.
+ - All code in the repo should use spaces for indentation (4 spaces for sources, 2 spaces for tests). If you want to use tabs you can configure git to convert back and forth.
  - All line breaks in the repo should be unix style LF. see http://help.github.com/line-endings/
  - No space inside parens (although the idiomatic.js mandates this, we decided that it makes the code all too fluffy). That is, the code should look like parseInt(num, 10);
 
