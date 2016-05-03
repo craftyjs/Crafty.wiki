@@ -2,21 +2,21 @@
 
 **June 2013**
 
-- Added a workaround for a webkit bug that prevented the load callback from triggering when using images that were already loaded.  (This often caused Tiled-Map-Importer to fail).
-- Rotation now works properly for elements with children attached, including collision areas
-- The "Text" component now provides a default font size and family ("10px sans-serif") making it possible to set one and not the other; entities no longer share font information; DOM text can be set to be unselectable
-- Inputs and textareas should work properly with canvas now
-- "Delay" component's `delay` now allows for repeating events; returns the proper result
-- Canvas and general drawing performance should be improved
-- indexedDB implementation is updated
-- Setting `_alpha=0`  and `visible=false` will now work properly
-- Keyboard events should now work properly in Opera.
-- When initializing Crafty, you can provide an element to use as the stage
+* Added a workaround for a webkit bug that prevented the load callback from triggering when using images that were already loaded.  (This often caused Tiled-Map-Importer to fail).
+* Rotation now works properly for elements with children attached, including collision areas
+* The "Text" component now provides a default font size and family ("10px sans-serif") making it possible to set one and not the other; entities no longer share font information; DOM text can be set to be unselectable
+* Inputs and textareas should work properly with canvas now
+* "Delay" component's `delay` now allows for repeating events; returns the proper result
+* Canvas and general drawing performance should be improved
+* indexedDB implementation is updated
+* Setting `_alpha=0`  and `visible=false` will now work properly
+* Keyboard events should now work properly in Opera.
+* When initializing Crafty, you can provide an element to use as the stage
 
 *Known Issues*
 
-- Multiple issues when changing the viewport
-- Quirks with SpriteAnimation in some corner cases
+* Multiple issues when changing the viewport
+* Quirks with SpriteAnimation in some corner cases
 
 [Detailed release notes](https://github.com/craftyjs/Crafty/wiki/Release-Note-0.5.4)
 
@@ -83,7 +83,7 @@
 * Adjusted how "Change" is triggered on flipping to minimize flooding
 * fix #243 fix areaMap for canvas
 * Added support for ZQSD keys in Fourway and Twoway components (for azerty keyboard layout)
-* Fixes #252. Gravity and Multiway can now be used on the same entity. 
+* Fixes #252. Gravity and Multiway can now be used on the same entity.
 * Modified the Gravity constant.
 * Fix cross browser issue with sound.
 * Crafty.DOM.inner.x and y are now calculated correctly
@@ -166,17 +166,107 @@
 * Added HTML component.
 
 ### 0.4.3
+* CSS 3D transforms
 * .attach() takes multiple objects
+* Fixed bug with getClientBoundingRect in FireFox
 * DOM elements get components added as classes
+* Fixed Canvas redraw bugs
 * Animate renamed to SpriteAnimation
-* Event names changed to PascalCase
+* Added basic mobile support
+* Fixed mousedown triggering twice
+* Draggable bugs fixed
 * Sprite takes a tile height if not square
+* Event names changed to PascalCase
 
 ### 0.4.2
+* Faster redraw for rotated entities and repeating background in canvas
 * Added a Crafty.settings object
+* Smaller game loop
+* Started mobile support (not ready yet)
+* Fixed a bug with DOM z-indexes being lower than the canvas
 * Added a smaller setter function. Removed getter
 * Removed unused components, Group, Health and Score.
+* Fixed rotation bug for IE6
+* .css bug fixed
+* Added a namespace for DOM methods (Crafty.DOM)
+* Fixed bug with viewport triggering mousedown twice
+* Mouse events take into account the viewport
+* Bugs in Draggable component fixed
+* Fixed Full screen mode resize bug
 * Added a namespace for DOM methods (Crafty.DOM)
 
 ### 0.4.1
 * Getters and setters added
+* Pause bug fixed
+
+### 0.4
+* .css() should accept both JS and CSS notation
+* .requires() method for adding components if not already added
+* Detect the browser ext (moz, webkit, o)
+* IE rotation and transparency support
+* Faster Draw Manager for canvas and Dom
+* Tween component
+* Fixed an error in addEvent (Leo Koppelkamm)
+* Collision now has a justStoppedHitting (Leo Koppelkamm)
+* Particles (Leo Koppelkamm)
+* Faster mouse events
+* Components now use title case
+* Crafty.pause method. Invoked when leaving the window or tab
+* Fixed crashing after inactivity
+* Global events, use Crafty.bind and Crafty.trigger
+* Repetition count for Animation component (Leo Koppelkamm)
+* Fixed typeahead find bug
+* .isDown() method for Controls component
+* Faster scrolling for DOM and canvas
+* .delay() and .requires() is chainable (sorenbs)
+* .DOM() will remove the previously created DOM element
+* Crafty.timer.getFPS() returns the current FPS (Leo Koppelkamm)
+
+### 0.3.2
+* Fixed a collision bug
+
+### 0.3.1
+* Window resize even on fullscreen
+* Use scrollTop and scrollLeft
+* Bug with .rotate()
+
+### 0.3
+* Unit tests
+* Use the inbuilt canvas background repeat (createPattern)
+* SAT collision
+* Window resize
+* defineProperty for IE9
+* Variable frame rate
+* Alpha - thanks to Josh Tynjala
+* areaMap will automatically offset when a polygon is passed - thanks to Adrian Gaudebert
+* Drawing optimization
+* persistant entities through scenes
+* .visible
+* Collision uses MBR, not using Crafty() use Crafty.hashMap()
+* More Audio instances - thanks to Josh Tynjala
+* Draggable component
+* Physics component
+* Loader accepts onProgress and onError callbacks with info on what is loaded and percentages - thanks to Josh Tynjala
+
+### 0.2.1
+**21/1/2011**
+* Global assets
+* Use of '*' in selector engine to select all entities
+* Bug fix for DOM elements using the mouse component
+
+
+### 0.2
+**13/1/2011**
+* Audio degrades without error in IE
+* .detach() method to undo the effects of .attach()
+* Objects will detach on remove event
+* Sprite maps can take optional padding values for maps with padding around objects
+* Fixed a typeahead bug with controls component
+* Onload functions that will be called as soon as Crafty.init() is called
+* Support object to detect support for HTML5 features and others
+* Loader to load assets before the game starts.
+* Rotation implemented
+
+### 0.1
+**22/12/2010**
+* First release
