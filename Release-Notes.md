@@ -1,3 +1,7 @@
+## 0.6.1
+
+* Fix bower compatibility
+
 ## 0.6.0
 
 **Notable changes and new features**
