@@ -1,3 +1,38 @@
+## 0.6.2
+
+* This release removes support for IE8!
+* New local storage interface
+
+Several Viewport fixes!
+
+* Rework and improve viewport animations such as zoom and pan
+* Fix error with canvas combined scale+translation
+* Altering viewport dimensions now automatically affects the canvas and DOM stage as well
+* Prevent custom bounds from being overwritten by _clamp
+* No longer forces fullscreen mode on mobile
+
+Other fixes and enhancements
+* Fix translation bug in Chrome 32+
+* Resolve conflict with requireJS
+* Add line-height and font-variant to DOM text entities.
+* Improve behavior of "Gravity" component.
+* Add `.get` method to crafty core.  (Returns a matched selection as an explicit array of elements)
+* Don't steal touch events from inputs+textareas
+* Added `offsetBoundary` to 2D; for custom drawing code
+* Fixed odd bug where CSS wasn't set in webkit browsers during DOM SpriteAnimation
+* Collision hitboxes now work even if they extend outside of the entity.
+* Added Crafty.pixelart() method to demand crisp pixels when upscaling
+* Allow a sprite-map border to be specified
+* "SpriteAnimation" now respects all sprite-map options
+* Crafty.frame works correctly now
+
+
+Development
+
+* Some reorganization of the source files
+* Added grunt-contrib-connect task for use as a local file server
+* Reorganized qunit tests; now run as two files, and checked by jshint
+
 ## 0.6.1
 
 * Fix bower compatibility
