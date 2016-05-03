@@ -1,3 +1,11 @@
+## 0.7.1
+
+A minor update with a few fixes.
+
+* Including Crafty cross-domain should no longer throw an uncaught exception when checking localStorage
+* Bug unregistering WebGL entities for some component types, causing the max entities limit to be reached too quickly
+* Fixes to the release process to ensure that bower release functions correctly
+
 ## 0.7.0
 
 Contains a lot of new functionality and bug fixes.
