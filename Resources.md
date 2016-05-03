@@ -16,7 +16,6 @@ https://github.com/louisstow/Crafty/tree/master/demos
 
 http://craftyjs.com/demos.php
 
-
 ### Questions
 [Google groups](https://groups.google.com/forum/#!forum/craftyjs)
 
@@ -26,3 +25,17 @@ http://craftyjs.com/demos.php
 [Free Game Images/Sounds and Musics](http://www.opengameart.org/)
 
 [Some more free Graphics](http://www.reinerstilesets.de/en)
+
+### Asset management scripts
+
+**Photoshop**
+
+http://www.garagegames.com/community/blogs/view/11527
+
+**Gimp**
+
+Creates a new spritesheet (animation frames) from the layers of an
+image:
+http://registry.gimp.org/node/20943
+E.g.:
+http://henriquebarone.animatubo.com/jogos/gimp-spritesheet.png
