@@ -1,3 +1,15 @@
+## 0.6.3
+
+No breaking changes and some optimizations.
+
+* Removed support for old browsers (IE7 - Getter Setters)
+* New Crafty Component Model which means you can bind to values changing like Backbone events
+* New function Crafty.pixelart(true);
+* Improved loader functionality
+* Remove of Craftycomponent.com module loader
+* Lot of bugs fixed and tests added
+* Improved tests setup
+
 ## 0.6.2
 
 * This release removes support for IE8!
