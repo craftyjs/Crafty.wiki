@@ -1,6 +1,8 @@
 ## 0.8.0
 Several important new features: raycasting, control over webgl shaders, a new system for wiring up inputs to entities, and more versatile graphics layers.
 
+Only minor breaking changes in this release.
+
 
 **New features**
 - The default WebGL shaders can now be overridden for existing components
