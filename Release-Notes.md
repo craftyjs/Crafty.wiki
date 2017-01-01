@@ -36,6 +36,8 @@ Only minor breaking changes in this release.
 - Updated node packages; switch to yarn over npm
 - Numerous documentation fixes
 
+[Commits since the last version](https://github.com/craftyjs/Crafty/compare/0.7.1...0.8.0-rc1).
+
 ## 0.7.1
 
 A minor update with a few fixes.
