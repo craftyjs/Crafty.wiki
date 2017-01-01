@@ -2,7 +2,7 @@
 Several important new features: raycasting, control over webgl shaders, a new system for wiring up inputs to entities, and more versatile graphics layers.
 
 
-** New features **
+**New features**
 - The default WebGL shaders can now be overridden for existing components
 - Raycast collision checking is now supported
 - A full revamp of how graphics layers are implemented:
@@ -20,16 +20,16 @@ Several important new features: raycasting, control over webgl shaders, a new sy
 - Easier to specify animations when the sprite spans multiple rows
 - "Jumper" component can now be triggered directly 
 
-** Breaking changes **
+**Breaking changes**
 - All drawing-related methods of the "2D" component moved to a new "Renderable" component. (This should only affect custom draw code -- WebGL/Canvas/DOM components automatically require "Renderable".)
 - "Multiway" and company have a differently implementation with slightly different behavior in some corner cases.
 
-** Bug fixes **
+**Bug fixes**
 - WebGL entities unregistered correctly
 - Fixes to "Gravity" component
 - Fixed issue where audio could continue repeating when only 1 play is specified
  
- ** Project **
+**Project**
 - Open sauce tests
 - Updated node packages; switch to yarn over npm
 - Numerous documentation fixes
