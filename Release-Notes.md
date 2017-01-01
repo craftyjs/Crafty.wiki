@@ -1,3 +1,39 @@
+## 0.8.0
+Several important new features: raycasting, control over webgl shaders, a new system for wiring up inputs to entities, and more versatile graphics layers.
+
+
+** New features **
+- The default WebGL shaders can now be overridden for existing components
+- Raycast collision checking is now supported
+- A full revamp of how graphics layers are implemented:
+  - Multiple instances of the same layer type are supported
+  - Static (UI) layers are supported, along with more general parallax effects
+  - The z-order of rendering layers can be specified
+- A revamp of how "Multiway" and company are implemeneted:
+  - A new "Control" system that maps specified user input to triggered event commands
+  - A "Controllable" entity that makes it simple to bind to these events
+- Text can now be dynamically generated each frame for the "Text" component
+- Better control over text alignment on Canvas
+- Changing the timer steptype now fires an event
+- Graphics layers created using Crafty.s
+- Pause supported by particle and delay components
+- Easier to specify animations when the sprite spans multiple rows
+- "Jumper" component can now be triggered directly 
+
+** Breaking changes **
+- All drawing-related methods of the "2D" component moved to a new "Renderable" component. (This should only affect custom draw code -- WebGL/Canvas/DOM components automatically require "Renderable".)
+- "Multiway" and company have a differently implementation with slightly different behavior in some corner cases.
+
+** Bug fixes **
+- WebGL entities unregistered correctly
+- Fixes to "Gravity" component
+- Fixed issue where audio could continue repeating when only 1 play is specified
+ 
+ ** Project **
+- Open sauce tests
+- Updated node packages; switch to yarn over npm
+- Numerous documentation fixes
+
 ## 0.7.1
 
 A minor update with a few fixes.
