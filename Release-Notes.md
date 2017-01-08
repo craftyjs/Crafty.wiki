@@ -25,6 +25,7 @@ Only minor breaking changes in this release.
 **Breaking changes**
 - All drawing-related methods of the "2D" component moved to a new "Renderable" component. (This should only affect custom draw code -- WebGL/Canvas/DOM components automatically require "Renderable".)
 - "Multiway" and company have a different implementation with slightly different behavior in some corner cases.  Triggering keyboard events directly on these entities will no longer work -- instead, trigger the related control events.
+- If you were previously setting `text-align` via CSS, you might need to switch to explicitly calling the new `textAlign` method.
 
 **Bug fixes**
 - WebGL entities unregistered correctly
