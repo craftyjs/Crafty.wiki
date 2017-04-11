@@ -74,7 +74,7 @@ Thanks to all the following people (and/or entities) for contributing to the dev
 * Steve <steve@steve-Inspiron14z.(none)>
 * dobnarr <dave@planktongames.com>
 * Guy Rozen <HolyEggplant@gmail.com>
-* mucaho <mkucko@gmail.com>
+* mucaho <mucaho@gmail.com>
 * starwed <starwed@gmail.com>
 * Steve <steven.byrnes@gmail.com>
 * smartboyathome <smartboyathome@gmail.com>
