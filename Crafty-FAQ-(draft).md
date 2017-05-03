@@ -137,7 +137,6 @@ You can add your own custom DOM elements alongside it to the `<body />`:
 
         // code your game
         ...
-
       }, false);
     </script>
   </body>
