@@ -155,7 +155,7 @@ There are several alternatives on how to add GUI elements that work on top of a 
 
 #### Treat custom GUI elements as Crafty entities
 A dedicated Crafty entity can [contain your custom HTML code](http://craftyjs.com/api/HTML.html). This entity behaves just like a normal entity and can be [drag & dropped](http://craftyjs.com/api/Draggable.html), [moved by input controls](http://craftyjs.com/api/Fourway.html) or [shifted out-of-view by the viewport](http://craftyjs.com/api/Crafty-viewport.html). In many cases you want to have static GUI elements, so you would probably add the entity to [a static UI layer](http://craftyjs.com/api/Crafty-createLayer.html). You can hook up [native DOM events](https://developer.mozilla.org/en-US/docs/Web/Events) to [trigger Crafty specific code](http://craftyjs.com/api/Crafty-trigger.html) or vice versa.
-```js
+```html
 <!DOCTYPE html>
 <html>
   <head>
@@ -197,7 +197,7 @@ A dedicated Crafty entity can [contain your custom HTML code](http://craftyjs.co
         var buttons = document.getElementsByClassName('button');
         for (var i = 0, l = buttons.length; i < l; ++i) {
           buttons[i].onclick = function(evt) {
-            Crafty.trigger('ButtonClick', evt.target.name);
+            Crafty.trigger("ButtonClick", evt.target.name);
           };
         }
 
