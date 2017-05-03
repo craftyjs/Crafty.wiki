@@ -146,7 +146,7 @@ You can add your own custom DOM elements alongside it to the `<body />`:
 
 ### Add GUI elements on top of Crafty's stage
 
-There are several alternatives on how to add GUI elements that work on top of a Crafty game:
+There are several alternatives on how to add GUI elements that work on top of a Crafty game. Some of them are:
 
 #### Use basic modal dialogs
   * Need to inform user about something very important? Use [`window.alert("Important message!");`](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)
@@ -154,7 +154,9 @@ There are several alternatives on how to add GUI elements that work on top of a 
   * Need to get user input? Use [`var username = window.prompt("Enter your username:", "Player1");`](https://developer.mozilla.org/en-US/docs/Web/API/Window/prompt)
 
 #### Treat custom GUI elements as Crafty entities
-A dedicated Crafty entity can [contain your custom HTML code](http://craftyjs.com/api/HTML.html). This entity behaves just like a normal entity and can be [drag & dropped](http://craftyjs.com/api/Draggable.html), [moved by input controls](http://craftyjs.com/api/Fourway.html) or [shifted out-of-view by the viewport](http://craftyjs.com/api/Crafty-viewport.html). In many cases you want to have static GUI elements, so you would probably add the entity to [a static UI layer](http://craftyjs.com/api/Crafty-createLayer.html). You can hook up [native DOM events](https://developer.mozilla.org/en-US/docs/Web/Events) to [trigger Crafty specific code](http://craftyjs.com/api/Crafty-trigger.html) or vice versa.
+A dedicated Crafty entity can [contain your custom HTML code](http://craftyjs.com/api/HTML.html). This entity behaves just like a normal entity and can be [drag & dropped](http://craftyjs.com/api/Draggable.html), [moved by input controls](http://craftyjs.com/api/Fourway.html) or [shifted out-of-view by the viewport](http://craftyjs.com/api/Crafty-viewport.html).   
+In many cases you want to have static GUI elements, so you would probably add the entity to [a static UI layer](http://craftyjs.com/api/Crafty-createLayer.html).   
+You can hook up [native DOM events](https://developer.mozilla.org/en-US/docs/Web/Events) to [trigger Crafty specific code](http://craftyjs.com/api/Crafty-trigger.html) or vice versa.
 ```html
 <!DOCTYPE html>
 <html>
@@ -200,6 +202,72 @@ A dedicated Crafty entity can [contain your custom HTML code](http://craftyjs.co
             Crafty.trigger("ButtonClick", evt.target.name);
           };
         }
+
+      }, false);
+    </script>
+  </body>
+</html>
+```
+
+#### Add custom GUI elements as children of Crafty's stage
+If you need more flexibility than in the previously described approaches, you can inject arbitrary HTML/CSS/JS into custom children of [Crafty's stage DOM element](http://craftyjs.com/api/Crafty-stage.html#Crafty-stage-elem).   
+Crafty code can modify the custom GUI elements or vice versa.   
+**Note:** If you change the DOM structure dynamically after Crafty is initialized (by adding / removing, resizing or moving DOM elements), you need to tell Crafty that the DOM has changed. Call [`Crafty.viewport.reload()`](http://craftyjs.com/api/Crafty-viewport.html) every time the DOM changes in that case.
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>My CraftyJs Game</title>
+    <script src="crafty.js"></script>
+    <!-- CSS for GUI: static main container and contained text component -->
+    <style>
+      #gui {
+        position: relative;
+        text-align: center;
+        z-index: 6000000;
+      }
+      #scoreText {
+        float: left;
+        color: blue;
+        font-size: x-large;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="cr-stage"></div>
+    <script>
+      window.addEventListener('load', function() {
+        // will init the game with specified dimensions in the #cr-stage div
+        Crafty.init(600, 300, document.getElementById('cr-stage'));
+
+        // green box which will go out-of-view with elapsed time
+        Crafty.e("2D, Canvas, Color, green_box")
+          .attr({x: 0, y: 0, w: 50, h: 50})
+          .color("rgb(0,255,0)");
+
+        // main gui component, put all your static gui stuff in here
+        var gui = document.createElement("div");
+        gui.setAttribute("id", "gui"); // set id!
+
+        // one of the gui components: score text
+        var scoreText = document.createElement("div");
+        scoreText.setAttribute("id", "scoreText"); // set id!
+        scoreText.appendChild(document.createTextNode("0"));
+        Crafty.bind("Score", function(newValue) {
+          // modify external gui component in response to Crafty event
+          scoreText.innerHTML = newValue;
+        });
+
+        // append external gui components - requires viewport reload!
+        gui.appendChild(scoreText);
+        Crafty.stage.elem.appendChild(gui);
+        Crafty.viewport.reload();
+
+        Crafty.bind("EnterFrame", function() {
+          Crafty.viewport.x += 1; // all entites will move but gui won't
+          Crafty.trigger("Score", Crafty.viewport.x);
+        });
 
       }, false);
     </script>
