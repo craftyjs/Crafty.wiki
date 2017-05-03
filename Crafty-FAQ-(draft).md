@@ -139,3 +139,11 @@ You can add your own custom DOM elements alongside it to the `<body />`:
 </html>
 ```
 **Note:** If you change the DOM structure dynamically after Crafty is initialized (by adding / removing, resizing or moving DOM elements), you need to tell Crafty that the DOM has changed. Call [`Crafty.viewport.reload()`](http://craftyjs.com/api/Crafty-viewport.html) every time the DOM changes in that case.
+
+### Add GUI elements on top of Crafty's stage
+
+There are several alternatives on how to add GUI elements that work on top of a Crafty game:
+* Use basic modal dialogs
+  * Need to inform user about something very important? Use [`window.alert("Important message!");`](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)
+  * Need to ask the user for permission? Use [`var ok = window.confirm("Proceed with action?");`](https://developer.mozilla.org/en-US/docs/Web/API/Window/confirm)
+  * Need to get user input? Use [`var username = window.prompt("Enter your username:", "Player1");`](https://developer.mozilla.org/en-US/docs/Web/API/Window/prompt)
