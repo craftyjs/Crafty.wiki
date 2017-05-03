@@ -62,6 +62,7 @@ Please search the [mailing list](https://groups.google.com/forum/#!forum/craftyj
 
 ## How can I use WebFonts?
 
+```html
     <html>
       <head><meta charset="UTF-8"> </head>
       <body>
@@ -96,7 +97,7 @@ Please search the [mailing list](https://groups.google.com/forum/#!forum/craftyj
         </script>
       </body>
     </html>
-
+```
 
 ## Why are my bullets passing through other entities without registering hits?
 
@@ -104,3 +105,37 @@ This phenomen is called "tunneling", which happens when fast moving, small entit
 In short, the problem is that the entity moves so fast that it never touches another entity and just jumps over it between two consecutive frames, as if no collision occurred.   
 This is usually circumvented by performing continuous collision detection, as described in more detail [here](http://www.stencyl.com/help/view/continuous-collision-detection/).
 However, you can approximate the CCD by expanding the collision search area to [the area the entity has skipped between frames](http://craftyjs.com/api/Motion.html#-motionDelta) (take a look at the `Supportable` component implementation). Care has to be taken to choose the first entity hit among multiple entities returned from such a [collision search](http://craftyjs.com/api/Crafty-map.html#Crafty-map-search).
+
+## How can I use custom GUI elements alongside Crafty?
+
+### Add GUI elements outside Crafty's stage
+
+All Crafty's visible entities are placed inside [Crafty's stage](http://craftyjs.com/api/Crafty-stage.html), more specifically they are placed as children of [Crafty's stage DOM element](http://craftyjs.com/api/Crafty-stage.html#Crafty-stage-elem) which defaults to `<div id='cr-stage' />`.
+You can add your own custom DOM elements alongside it to the `<body />`:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>My CraftyJs Game</title>
+    <script src="crafty.js"></script>
+  </head>
+  <body>
+    <div id="header">My custom header</div>
+    <div id="content">
+      <div><p>My game description</p></div>
+      <div id="cr-stage"></div>
+    </div>
+    <div id="footer">My custom footer</div>
+    <script>
+      window.addEventListener('load', function() {
+        // will init the game with specified dimensions in the #cr-stage div
+        Crafty.init(600, 300, document.getElementById('cr-stage'));
+        // code your game
+        ...
+      }, false);
+    </script>
+  </body>
+</html>
+```
+**Note:** If you change the DOM structure dynamically after Crafty is initialized (by adding / removing, resizing or moving DOM elements), you need to tell Crafty that the DOM has changed. Call [`Crafty.viewport.reload()`](http://craftyjs.com/api/Crafty-viewport.html) every time the DOM changes in that case.
