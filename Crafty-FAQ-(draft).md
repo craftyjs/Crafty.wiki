@@ -122,17 +122,22 @@ You can add your own custom DOM elements alongside it to the `<body />`:
   </head>
   <body>
     <div id="header">My custom header</div>
+
     <div id="content">
       <div><p>My game description</p></div>
       <div id="cr-stage"></div>
     </div>
+
     <div id="footer">My custom footer</div>
+
     <script>
       window.addEventListener('load', function() {
         // will init the game with specified dimensions in the #cr-stage div
         Crafty.init(600, 300, document.getElementById('cr-stage'));
+
         // code your game
         ...
+
       }, false);
     </script>
   </body>
