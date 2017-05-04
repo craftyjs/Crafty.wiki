@@ -22,7 +22,7 @@ For debugging, starting in version 0.6.0, you can run the command `console.log(C
 
 If you are always drawing the same image, it is usually easier to just load the image file and use the `Image` component or `Crafty.sprite`. But if the image changes in too many ways to pre-load, you can do custom canvas drawing. You should make your own component with the custom drawing routine bound to the `"Draw"` event. Here is a simple example to use as a template. Let's call it "DiagonalLine":
 
-```
+```js
 Crafty.c("DiagonalLine", {
     init: function () {
         this.requires("2D, Canvas");
@@ -103,8 +103,8 @@ Please search the [mailing list](https://groups.google.com/forum/#!forum/craftyj
 
 This phenomen is called "tunneling", which happens when fast moving, small entities pass through other thin entities.
 In short, the problem is that the entity moves so fast that it never touches another entity and just jumps over it between two consecutive frames, as if no collision occurred.   
-This is usually circumvented by performing continuous collision detection, as described in more detail [here](http://www.stencyl.com/help/view/continuous-collision-detection/).
-However, you can approximate the CCD by expanding the collision search area to [the area the entity has skipped between frames](http://craftyjs.com/api/Motion.html#-ccdbr) (take a look at the `Supportable` component implementation). Care has to be taken to choose the first entity hit among multiple entities returned from such a [collision search](http://craftyjs.com/api/Crafty-map.html#Crafty-map-search).
+This is usually circumvented by performing continuous collision detection, as described in more detail [here](http://www.stencyl.com/help/view/continuous-collision-detection/).  
+However, you can approximate the CCD by considering [the area the entity has skipped between frames](http://craftyjs.com/api/Motion.html#-ccdbr) (referred to as `ccdbr`). Using this `.ccdbr()`you can perform a [collision search](http://craftyjs.com/api/Crafty-map.html#Crafty-map-search). Since it's an approximation you have to choose the appropriate entity hit among multiple entities returned from such a search - in this case you would probably choose the nearest entity to the bullet's [position from the previous frame](http://craftyjs.com/api/Motion.html#-motionDelta). Take a look at the [`Supportable` component](http://craftyjs.com/api/Supportable.html) implementation for example.
 
 ## How can I use custom GUI elements alongside Crafty?
 
