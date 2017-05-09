@@ -110,21 +110,21 @@ could lead to solution to the other ideas.
 * Add method of storing a DOM of entites
 * Implement a DOM access method.
 
-###Crafty Builder
+### Crafty Builder
 ---
 
 - **Explanation:** A web based interface to create games in Crafty.
 - **Expected Results:** A proof of concept that can produce simple games and organise Crafty components, entities, assets, events and scenes.
 - **Required Knowledge:** JavaScript, HTML5, DOM interaction and organisation
 
-###Crafty Optimization
+### Crafty Optimization
 ---
 
 - **Explanation:** Conduct performance tests of drawing methods, game loop, spatial data structure and other internals of Crafty.
 - **Expected Results:** Find opportunity for optimization in the internals.
 - **Required Knowledge:** JavaScript, Performance Testing, Algorithms & Data Structures
 
-###Mobile Support in Crafty
+### Mobile Support in Crafty
 ----
 
 - **Explanation:** Optimize the internals for mobile performance as well as input. Mainly in mobile browsers (Opera Mobile, Android Browser).
@@ -169,7 +169,19 @@ In short, v8's compiler:
    * a function parameter should have the same type across invocations - e.g. `int` and `float` are different types
 * doesn't like exception throwing and catching
 * doesn't like some new ES6+ features
-* doesn't like fiddling too much with function `arguments`
+* doesn't like fiddling too much with function `arguments`, this also includes changing parameters and their types based on the currently used signature determined by `arguments.length`.
+```js
+draw: function (ctx, x, y, w, h) {
+    if (arguments.length === 4) {
+        h = w;
+        w = y;
+        y = x;
+        x = ctx;
+        ctx = this._drawContext;
+    }
+    ...
+}
+```
 * has tricky optimizations regarding `for .. in` loops; if I correctly understand, article suggests
 ```js
 var keys = Object.keys(obj);
