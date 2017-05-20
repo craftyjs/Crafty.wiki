@@ -1,4 +1,4 @@
-# The Repository List
+# Repositories Explained
 
 There are several repositories hosted on GitHub under the [craftyjs project](https://github.com/craftyjs):
 
@@ -6,7 +6,7 @@ There are several repositories hosted on GitHub under the [craftyjs project](htt
 - [craftyjs.github.com](https://github.com/craftyjs/craftyjs.github.com):  The development section for [craftyjs.com](http://craftyjs.com). Its files are hosted on the [homepage](http://craftyjs.com). 
 - [CraftyComponents](https://github.com/craftyjs/CraftyComponents):  Web page file for [CraftyComponents](http://craftycomponents.com) which features a lots of snippets (or fiddles) of code, links to FlexPi, and other add-ons. **Outdated:** The site is no longer maintained. Components are featured on the main Crafty site: [craftyjs.com/components](http://craftyjs.com/components/)
 
-# Repository Structure
+# Main Repository Structure
 
 This is an explanation of the main library development repo.
 
