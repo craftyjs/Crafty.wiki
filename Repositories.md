@@ -4,6 +4,7 @@ There are several repositories hosted on GitHub under the [craftyjs project](htt
 
 - [Crafty](https://github.com/craftyjs/Crafty):  The development section for the library. Features the [issue & bug tracker](https://github.com/craftyjs/Crafty/issues). It is pointed to for [[Release-Notes]] from the [homepage](http://craftyjs.com) and by [CraftyComponents](http://craftycomponents.com)
 - [craftyjs.github.com](https://github.com/craftyjs/craftyjs.github.com):  The development section for [craftyjs.com](http://craftyjs.com). Its files are hosted on the [homepage](http://craftyjs.com). 
+- [demos](https://github.com/craftyjs/demos): Various demos and games built with Crafty which are featured on the [homepage](http://craftyjs.com).
 - [CraftyComponents](https://github.com/craftyjs/CraftyComponents):  Web page file for [CraftyComponents](http://craftycomponents.com) which features a lots of snippets (or fiddles) of code, links to FlexPi, and other add-ons. **Outdated:** The site is no longer maintained. Components are featured on the main Crafty site: [craftyjs.com/components](http://craftyjs.com/components/)
 
 # Main Repository Structure
