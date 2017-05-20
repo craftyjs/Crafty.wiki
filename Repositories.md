@@ -14,7 +14,8 @@ These are the important directories:
 
 * `/src` -- The source code for Crafty, broken into separate files that are reassembled
 * `/build`  -- Scripts for building crafty and its API documentation
-* `/tests` -- Unit and integration tests (using the qunit framework) and regression tests (using webdriver)
+* `/tests/unit` -- Unit and integration tests (using the qunit framework)
+* `/tests/webdriver` -- Regression tests (using webdriver)
 * `/playgrounds` -- Small tech demos of various parts of Crafty's functionality.  They can be used to check functionality not covered by tests (such as whether specific rendering techniques work!)
 
 ###  Building
