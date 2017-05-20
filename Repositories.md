@@ -2,35 +2,30 @@
 
 There are several repositories hosted on GitHub under the [craftyjs project](https://github.com/craftyjs):
 
-- [craftyjs.github.com](https://github.com/craftyjs/craftyjs.github.com):  A development section for [craftyjs.com](http://craftyjs.com).  It is updated frequently; it is [the suggested fork](http://craftyjs.com/tutorial/) on the webpage; it contains more files including nonworking demos.  These are the files on the [homepage](http://craftyjs.com). 
-- [Crafty](https://github.com/craftyjs/Crafty):  A development section for the library.  It is pointed to for release notes from the [homepage](http://craftyjs.com) and by [CraftyComponents](http://craftycomponents.com); it has the issues ([bug list](https://github.com/craftyjs/Crafty/issues)); it has the most forks; it has the crafty.js broken into seperate files with tools for reassembling.  It does have a copy of some demos and the api code.  
-- [craftyjs.com](https://github.com/craftyjs/craftyjs.com):  Another copy of the website, with an index.php.  Does not appear to be frequently updated and may be inactive.
-- [CraftyComponents](https://github.com/craftyjs/CraftyComponents):  Web page file for [CraftyComponents](http://craftycomponents.com) which features a lots of snippets (or fiddles) of code, links to FlexPi, and other add-ons.
+- [Crafty](https://github.com/craftyjs/Crafty):  The development section for the library. Features the [issue & bug tracker](https://github.com/craftyjs/Crafty/issues). It is pointed to for [[Release-Notes]] from the [homepage](http://craftyjs.com) and by [CraftyComponents](http://craftycomponents.com)
+- [craftyjs.github.com](https://github.com/craftyjs/craftyjs.github.com):  The development section for [craftyjs.com](http://craftyjs.com). Its files are hosted on the [homepage](http://craftyjs.com). 
+- [CraftyComponents](https://github.com/craftyjs/CraftyComponents):  Web page file for [CraftyComponents](http://craftycomponents.com) which features a lots of snippets (or fiddles) of code, links to FlexPi, and other add-ons. **Outdated:** The site is no longer maintained. Components are featured on the main Crafty site: [craftyjs.com/components](http://craftyjs.com/components/)
 
 # Repository Structure
 
-This is an explanation of the main Crafty repo.
+This is an explanation of the main library development repo.
 
 These are the important directories:
 
-* `/src` -- The source code for Crafty
-* `/build`  -- Scripts for building crafty and its documentation
-* `/tests` -- Unit tests using the qunit framework.  (Several are broken, but core and events should work.)
-* `/demos` -- Small demos of various parts of Crafty's functionality.  They can be used to check functionality not covered by the unit tests (such as whether rendering works!)
+* `/src` -- The source code for Crafty, broken into seperate files that are reassembled
+* `/build`  -- Scripts for building crafty and its API documentation
+* `/tests` -- Unit and integration tests (using the qunit framework) and regression tests (using webdriver)
+* `/playgrounds` -- Small tech demos of various parts of Crafty's functionality.  They can be used to check functionality not covered by tests (such as whether specific rendering techniques work!)
 
 ###  Building
 
-The build scripts currently use node.  For now you can also use the old php scripts.  
-
-Full information can be found [here](https://github.com/craftyjs/Crafty/wiki/Building)
+The build scripts currently use node. 
+Full information can be found in [[wiki:Building|Building]].
 
 ### Testing
-If you've set up the grunt environment, you can run the tests with the command `grunt qunit`.  The tests will use node's javascript engine (V8, same as Chrome), with PhantomJS for rendering.
+If you've set up the grunt environment, you can run the tests with the command `grunt check`.  The tests will use node's javascript engine (V8, same as Chrome), with PhantomJS for rendering.
 
-You can also open up the html files to run the tests in a browser, which is necessary to test alternate browser engines.  The following tests should pass; others might.  (TODO: update this list)
-
-* **core.html** -- tests many parts of Crafty's core functionality
-* **events.html** -- tests several aspects of Crafty's event system
+You can also open up the [tests/unit/index.html](https://github.com/craftyjs/Crafty/blob/develop/tests/unit/index.html) file to run unit & integration tests in a browser, which is necessary to test alternate browser engines.
 
 ### Source code
 To make Crafty more maintainable, it is split into many separate source files.  Build scripts concatanate these files into one monolithic files: `crafty.js`.  Comments in the source code are used to generate the documentation.
