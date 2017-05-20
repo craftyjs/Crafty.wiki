@@ -13,7 +13,7 @@ That's it!  Now you can use these commands:
 * `grunt`: builds crafty.js and validates it.
 * `grunt api`: builds the documentation
 * `grunt view-api`: builds the documentation, and opens it in your default browser
-* `grunt check`: runs unit tests and lints
+* `grunt check`: runs tests and lints
 * `grunt uglify`: minifies crafty.js
 * `grunt release`: builds crafty.js, crafty-min.js, and the documentation
 
