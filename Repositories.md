@@ -28,7 +28,7 @@ If you've set up the grunt environment, you can run the tests with the command `
 You can also open up the [tests/unit/index.html](https://github.com/craftyjs/Crafty/blob/develop/tests/unit/index.html) file to run unit & integration tests in a browser, which is necessary to test alternate browser engines.
 
 ### Source code
-To make Crafty more maintainable, it is split into many separate source files.  Build scripts concatanate these files into one monolithic files: `crafty.js`.  Comments in the source code are used to generate the documentation.
+To make Crafty more maintainable, it is split into many separate source files.  Build scripts concatanate these files into one monolithic file: `crafty.js`.  Comments in the source code are used to generate the documentation.
 
 **core.js** - Core methods:
  - `Crafty.c` for creating components, `Crafty.e` for entities
