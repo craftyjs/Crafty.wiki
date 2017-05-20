@@ -1,3 +1,5 @@
+Regression tests are run with webdriver. They compare actual screenshots of various test scenes to expected ones recorded at a previous release.
+
 ## What are those tests?
 
 These tests consist of two test files:
