@@ -2,31 +2,20 @@
 
 A large number of performance improvements lead to a larger than normal set of breaking changes in this release.  There was some refactoring of control systems, and built-in support for freezing entities allows for some performance optimizations when spawning and destroying large numbers of identical entities.
 
+### New features
 - Several internal changes to how input and control events are dispatched.  (#1121, also for an overview https://github.com/craftyjs/Crafty/projects/1)
 	- Mouse scroll supported (#1115)
 - Properties shorthand for systems (#1122) and entities (#1096), allowing simpler definition of getter/setter behavior
 - Support for freezing/unfreezing entities (#1087), which essentially remove an entity from the gamestate while preserving its internal state.  This allows useful optimizations such as reusing entities. 
 - Support setting the size of a custom stage element (#1154)
 - Allow passing a list of components as an argument list when calling `requires` (#1150)
--  Allow sprite animations to be specified with a list of named positions (1091, 1114)
-- Fix a bug when when destroying pointer entities could result in double-decrementing the pointer entity counter for their layer #1143
+- Allow sprite animations to be specified with a list of named positions (1091, 1114)
 - Allow controls to be destroyed, and fire events on creation/destruction #1133
 - Several improvements to input events (#1121)
 - Add `ox` and `oy` properties that get and set the position of the entities origin on the stage
 - Bind the callbacks in a components `event` prop before running `init`(#1131)
-- Change how Canvas partial redraws work to rely on the spatial map grid struture as an optimization in the common case(#1125)
 - Allow specifying multiway behavior when calling fourway (#1094)
-- Bugfix for weird behavior with cancelTween (1113)
 - "SetStyle" event emitted when using the `.css` method on DOM entities.
-
-- A large number of optimizations to simplify events and allocate fewer object.  These effect:
-	- How the 'Motion' component fires events #1146
-	- spatial map search and collision algorithms #1147
-	- how the 'Rotate' event fires #1145
-	- the "Particles" component; should now render more like other standard graphics components #1132, #1141
-	- the `Crafty("component")` selector (1117)
-	- Misc allocation fixes (#1136, #1137, #1138)
-
 
 ### Breaking changes
 
@@ -43,6 +32,17 @@ A large number of performance improvements lead to a larger than normal set of b
 	- TouchOver and TouchOut replace those events, which are triggered when a finger enters or leaves the entity.
 - Crafty.selected now defaults to true rather than false
 
+### Bug fixes and optimizations
+- Fix a bug when when destroying pointer entities could result in double-decrementing the pointer entity counter for their layer #1143
+- Bugfix for weird behavior with cancelTween (1113)
+- A large number of optimizations to simplify events and allocate fewer object.  These effect:
+	- How the 'Motion' component fires events #1146
+	- spatial map search and collision algorithms #1147
+	- how the 'Rotate' event fires #1145
+	- the "Particles" component; should now render more like other standard graphics components #1132, #1141
+	- the `Crafty("component")` selector (1117)
+        - How Canvas partial redraws work (bnow rely on the spatial map grid struture as an optimization in the common case) (#1125)
+	- Misc allocation fixes (#1136, #1137, #1138)
 
 ## 0.8.0
 Several important new features: raycasting, control over webgl shaders, a new system for wiring up inputs to entities, and more versatile graphics layers.
