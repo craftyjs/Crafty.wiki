@@ -28,7 +28,7 @@ A large number of performance improvements lead to a larger than normal set of b
 	- Misc allocation fixes (#1136, #1137, #1138)
 
 
-## Breaking changes
+### Breaking changes
 
 - **Major**: Built-in components moved to use "UpdateFrame" rather than "EnterFrame".  "EnterFrame" is still fired once per frame, before the "UpdateFrame" event, and so will occur before things like "Motion" have been processed. #1034
 - **Major**: The "Moved" event is removed completely (use "Move" instead) #1146
