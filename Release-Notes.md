@@ -1,4 +1,5 @@
 ## 0.9.0 (pre-release)
+*(This set of changes is in the develop branch, but has yet to be released)*
 
 A large number of performance improvements lead to a larger than normal set of breaking changes in this release.  There was some refactoring of control systems, and built-in support for freezing entities allows for some performance optimizations when spawning and destroying large numbers of identical entities.
 
