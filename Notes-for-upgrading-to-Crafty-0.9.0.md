@@ -21,9 +21,18 @@ A second change is that the `Motion` component now sets an entities x/y position
 - Previously, simple collision detection which simply "unmoved" the object would never-the-less allow an entity to slide along a wall when moving diagonally.  This is because the motion happened in two steps, and only the axis moving into the wall would be cancelled.
 - Now, because the motion is accomplished in one step, you'll need to do some sort of additional work to preserve that behavior.  If both entities have `Collision` you can use the `overlap`/`nx`/`ny` properties of the SAT collision results to accomplish this.
 
+A third change is to angular motion: the `Rotate` event now only passes the rotation amount in degrees, rather than a complicated object that contained pre-calculated but redundant information.
+
 ## Collision: normal object flattened
 
 When reporting a SAT collision, Crafty provides information about the minimum translation vector (MVT) necessary to resolve a collision.  Previously, the normal of the MVT was reported as an object attached to the results.  (For whatever reason, this was never part of the official documentation, but was mentioned indirectly in some places.)  In the new scheme, the normal components are top level properties of the collision object:
 
 Old style: `{obj:entity, normal: {x: 1, y: 0},  overlap: 10}`
 New style: `{obj:entity, nx: 1, ny: 0,  overlap: 10}`
+
+## Collision: search split into two methods
+Sometimes it might be necessary to use `Crafty.map.search` instead of the methods provided by `Collision`.  This previously supported a boolean flag that controlled whether the search "filtered" the results.  In this context, filtering means:
+- Entities are guaranteed to overlap with the passed region, rather than just being candidates.
+- Any duplicate entries are removed from the list.
+
+Now `search` only supports the filtered version -- if unfiltered search is necessary, just use `unfilteredSearch` instead.  (The likely reason to use unfiltered search is because you need to do a more complicated intersection check than simple overlap -- that's what the `Collision` component does, for instance.)
