@@ -21,7 +21,7 @@ A second change is that the `Motion` component now sets an entities x/y position
 - Previously, simple collision detection which simply "unmoved" the object would never-the-less allow an entity to slide along a wall when moving diagonally.  This is because the motion happened in two steps, and only the axis moving into the wall would be cancelled.
 - Now, because the motion is accomplished in one step, you'll need to do some sort of additional work to preserve that behavior.  If both entities have `Collision` you can use the `overlap`/`nx`/`ny` properties of the SAT collision results to accomplish this.
 
-## Collision result changes
+## Collision: normal object flattened
 
 When reporting a SAT collision, Crafty provides information about the minimum translation vector (MVT) necessary to resolve a collision.  Previously, the normal of the MVT was reported as an object attached to the results.  (For whatever reason, this was never part of the official documentation, but was mentioned indirectly in some places.)  In the new scheme, the normal components are top level properties of the collision object:
 
