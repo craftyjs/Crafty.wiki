@@ -28,6 +28,7 @@ A third change is to angular motion: the `Rotate` event now only passes the rota
 When reporting a SAT collision, Crafty provides information about the minimum translation vector (MVT) necessary to resolve a collision.  Previously, the normal of the MVT was reported as an object attached to the results.  (For whatever reason, this was never part of the official documentation, but was mentioned indirectly in some places.)  In the new scheme, the normal components are top level properties of the collision object:
 
 Old style: `{obj:entity, normal: {x: 1, y: 0},  overlap: 10}`
+
 New style: `{obj:entity, nx: 1, ny: 0,  overlap: 10}`
 
 ## Collision: search split into two methods
